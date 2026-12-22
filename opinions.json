@@ -165,21 +165,6 @@
   },
   {
    "stance": "oppose",
-   "group": "press",
-   "date": "2026-12-21",
-   "org": "천지일보",
-   "name": "사설",
-   "overseas": false,
-   "summary": "금융 기반시설이 서울에 모인 상황에서 한은만 떼어 내면 정책의 기민성이 떨어진다며 한은의 반대에 일리가 있다고 평가했다.",
-   "links": [
-    [
-     "천지일보",
-     "https://www.newscj.com/news/articleView.html?idxno=3459308"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
    "group": "overseas",
    "date": "2026-12-20",
    "org": "피터슨국제경제연구소(PIIE) 선임연구위원 · 전 IMF 수석이코노미스트",
@@ -239,21 +224,6 @@
     [
      "서울신문",
      "https://www.seoul.co.kr/news/economy/2026/12/21/20261221008004"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
-   "group": "press",
-   "date": "2026-12-20",
-   "org": "도민연합뉴스 칼럼",
-   "name": "복광수",
-   "overseas": false,
-   "summary": "한은은 일반 공공기관과 다르며, 1조원 가까운 비용을 들일 타당성이 제시되지 않았다고 비판했다.",
-   "links": [
-    [
-     "도민연합뉴스",
-     "https://www.krcom.co.kr/news/articleView.html?idxno=302047"
     ]
    ]
   },
@@ -538,21 +508,6 @@
   },
   {
    "stance": "support",
-   "group": "press",
-   "date": "2026-12-22",
-   "org": "영남일보",
-   "name": "사설",
-   "overseas": false,
-   "summary": "서울을 떠나지 못할 이유보다 지방에서도 제 역할을 할 방안을 찾는 것이 순리라고 주장했다. 사설 원문 주소를 찾지 못해 이를 인용한 기사로 연결한다.",
-   "links": [
-    [
-     "미디어오늘 인용 기사",
-     "https://www.mediatoday.co.kr/news/articleView.html?idxno=339280"
-    ]
-   ]
-  },
-  {
-   "stance": "support",
    "group": "official",
    "date": "2026-12-21",
    "org": "청와대",
@@ -572,21 +527,6 @@
   },
   {
    "stance": "support",
-   "group": "press",
-   "date": "2026-12-21",
-   "org": "경북매일",
-   "name": "기획기사",
-   "overseas": false,
-   "summary": "1950년 한은 본점이 대구로 옮겨 온 역사와 금융 기반시설 등을 들어 대구가 이전 최적지라고 주장했다.",
-   "links": [
-    [
-     "경북매일",
-     "https://www.kbmaeil.com/article/20261221500208"
-    ]
-   ]
-  },
-  {
-   "stance": "support",
    "group": "politics",
    "date": "2026-12-20",
    "org": "대통령",
@@ -601,36 +541,6 @@
     [
      "경향신문",
      "https://www.khan.co.kr/article/202612202224005/"
-    ]
-   ]
-  },
-  {
-   "stance": "support",
-   "group": "press",
-   "date": "2026-12-20",
-   "org": "중도일보",
-   "name": "사설",
-   "overseas": false,
-   "summary": "한은만 예외일 이유가 없고, 서울 소재를 정한 한국은행법 제7조는 법 개정으로 바꿀 수 있다고 주장했다.",
-   "links": [
-    [
-     "중도일보",
-     "https://www.joongdo.co.kr/web/view.php?key=20261220010006904"
-    ]
-   ]
-  },
-  {
-   "stance": "support",
-   "group": "press",
-   "date": "2026-12-20",
-   "org": "전남일보",
-   "name": "사설",
-   "overseas": false,
-   "summary": "본점 이전을 금리 결정권 상실로 연결하는 것은 비약이라며, 시장 접촉 부서는 서울에 두고 본점을 옮기는 방안과 전남광주 유치를 제안했다.",
-   "links": [
-    [
-     "전남일보",
-     "https://www.jnilbo.com/news/articleView.html?idxno=90000095387"
     ]
    ]
   },
@@ -710,21 +620,6 @@
     [
      "한국경제",
      "https://www.hankyung.com/article/202612212561i"
-    ]
-   ]
-  },
-  {
-   "stance": "support",
-   "group": "press",
-   "date": "2026-12-18",
-   "org": "이세종경제",
-   "name": "사설",
-   "overseas": false,
-   "summary": "금융위원회의 세종 이전이 예정된 만큼 한은 본점의 최적지도 세종이라며 세종시장의 입장을 지지했다.",
-   "links": [
-    [
-     "이세종경제",
-     "https://www.e-sejong.co.kr/news/articleView.html?idxno=14911"
     ]
    ]
   },
@@ -875,36 +770,6 @@
     [
      "서울신문",
      "https://www.seoul.co.kr/news/economy/2026/12/21/20261221008004"
-    ]
-   ]
-  },
-  {
-   "stance": "neutral",
-   "group": "press",
-   "date": "2026-12-20",
-   "org": "시대신문",
-   "name": "사설",
-   "overseas": false,
-   "summary": "독립성이 훼손된다고 단정할 수는 없으나 사전 협의와 연구 없이 추진한 것은 경솔하다며 효과와 비용부터 따지자고 했다.",
-   "links": [
-    [
-     "시대신문",
-     "https://www.sidae.com/article/2026122014470727763"
-    ]
-   ]
-  },
-  {
-   "stance": "neutral",
-   "group": "press",
-   "date": "2026-12-20",
-   "org": "대경일보",
-   "name": "사설",
-   "overseas": false,
-   "summary": "균형발전과 중앙은행의 안정성이 모두 훼손되지 않도록 양측이 물러서 합의점을 찾아야 한다고 했다.",
-   "links": [
-    [
-     "대경일보",
-     "https://www.dkilbo.com/news/articleView.html?idxno=565210"
     ]
    ]
   },
@@ -1154,66 +1019,6 @@
     [
      "서울신문",
      "https://www.seoul.co.kr/news/economy/2026/12/21/20261221008004"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
-   "group": "press",
-   "date": "2026-12-20",
-   "org": "글로벌이코노믹 칼럼",
-   "name": "김대호",
-   "overseas": false,
-   "summary": "주요국 중앙은행은 수도나 금융 중심지를 지켜 왔다며, 시장과의 거리와 위기 대응, 독립성의 상징이 흔들릴 우려를 들어 이전에 비판적인 견해를 밝혔다. 균형발전과 독립성을 함께 살리는 설계가 필요하다고도 했다.",
-   "links": [
-    [
-     "글로벌이코노믹",
-     "https://www.g-enews.com/article/Global-Biz/2026/12/202612181515272769906806b77b_1"
-    ]
-   ]
-  },
-  {
-   "stance": "neutral",
-   "group": "press",
-   "date": "2026-12-21",
-   "org": "폴리뉴스 기자",
-   "name": "전규열",
-   "overseas": false,
-   "summary": "칼럼. 찬반 이분법으로 풀 문제가 아니라며 국회 중심의 공론화와 비용·편익 분석을 주문했다. 지역본부 강화, 서울·세종 기능 분산 등을 대안으로 제시했다.",
-   "links": [
-    [
-     "폴리뉴스",
-     "https://www.polinews.co.kr/news/articleView.html?idxno=751286"
-    ]
-   ]
-  },
-  {
-   "stance": "neutral",
-   "group": "press",
-   "date": "2026-12-21",
-   "org": "인사이트코리아 기자",
-   "name": "박지훈",
-   "overseas": false,
-   "summary": "기자수첩. 한은이 서울에 남아야 할 이유는 있을 수 있지만, 독립성이 소재지에 달렸다는 주장은 설득력이 부족하다고 했다. 독립성은 소신 있는 정책 결정과 제도에서 나온다고 봤다.",
-   "links": [
-    [
-     "인사이트코리아",
-     "https://www.insightkorea.co.kr/news/articleView.html?idxno=261853"
-    ]
-   ]
-  },
-  {
-   "stance": "neutral",
-   "group": "press",
-   "date": "2026-12-22",
-   "org": "이뉴스투데이 주필",
-   "name": "박현갑",
-   "overseas": false,
-   "summary": "칼럼. 한은을 배제한 추진은 시장에 잘못된 신호를 줄 수 있지만, 한은의 반대 논리도 모두 설득력 있는 것은 아니라고 했다. 독립성 영향과 비용을 함께 검증한 뒤 결정하자고 제안했다.",
-   "links": [
-    [
-     "이뉴스투데이",
-     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506876"
     ]
    ]
   },

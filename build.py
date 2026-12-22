@@ -18,7 +18,7 @@ group: politics 정치인(선출직·정당), official 관료(정부·청와대)
   overseas 해외(외국 학자·국제기구·외국 금융회사와 언론). overseas 가 true 이면 group 은 반드시 overseas 로 적는다
 
 화면에는 이름을 앞에, 소속을 뒤에 쓴다. name 이 UNNAMED 에 있으면(사설 등) 매체·기관명이 앞에 온다.
-같은 사람·매체의 같은 기사, 또는 같은 날의 같은 사람은 건너뛴다. 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
+같은 사람·매체의 같은 기사, 또는 같은 날의 같은 사람은 건너뛴다. 언론은 org 가 MAJOR_PRESS 의 매체명으로 시작하는 것만 싣는다(지역지·소규모 매체 제외). 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
 """
 import argparse
 import datetime as dt
@@ -42,6 +42,13 @@ GROUPS = [("politics", "정치인"), ("official", "관료"), ("academia", "학�
 KEYS = {"stance", "group", "date", "org", "name", "overseas", "summary", "links"}
 # 사람 이름이 아닌 name: 매체·기관명(org)을 앞에 보인다
 UNNAMED = {"사설", "칼럼", "기획기사", "보고서", "관계자", "공식 답변", "입장문 · 논평", "경제학자 7명 의견 종합"}
+# 언론(group press)은 주요 언론만 싣는다. org 가 이 이름으로 시작하지 않으면 --add 때 건너뛴다
+MAJOR_PRESS = (
+    "조선일보", "중앙일보", "동아일보", "한국일보", "한겨레", "경향신문", "서울신문", "국민일보", "세계일보", "문화일보",
+    "아시아투데이", "매일경제", "한국경제", "서울경제", "헤럴드경제", "머니투데이", "파이낸셜뉴스", "아시아경제",
+    "이데일리", "이투데이", "아주경제", "연합뉴스", "연합인포맥스", "뉴시스", "뉴스1",
+    "KBS", "MBC", "SBS", "CBS", "YTN", "JTBC", "MBN", "TV조선", "채널A", "코리아헤럴드", "코리아타임스", "코리아중앙데일리",
+)
 MAX_SUMMARY = 220  # 전문을 옮기지 않고 요지만 싣는다
 
 
@@ -142,6 +149,9 @@ def main():
             check(x)
         added = 0
         for x in new:
+            if x["group"] == "press" and not x["org"].startswith(MAJOR_PRESS):
+                print("건너뜀(주요 언론 아님):", x["date"], x["org"], x["name"])
+                continue
             if is_dup(x, data["items"]):
                 print("건너뜀(중복):", x["date"], x["org"], x["name"])
                 continue
