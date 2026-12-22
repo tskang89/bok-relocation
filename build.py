@@ -4,9 +4,13 @@
   python build.py --add new.json  새 항목을 검사해 넣고 페이지를 다시 만든다
 
 항목 꼴(new.json 은 이 항목들의 목록):
-  {"stance": "oppose|support|neutral", "date": "2026-12-23", "org": "소속기관·직함",
+  {"stance": "oppose|neutral|support", "group": "politics|official|bok|academia|press",
+   "date": "2026-12-23", "org": "소속기관·직함",
    "name": "이름(사설이면 '사설')", "overseas": false, "summary": "요지",
    "links": [["매체명", "https://..."]]}
+
+group: politics 정치인(선출직·정당), official 관료(정부·청와대, 국제기구), bok 한국은행(전·현직, 노조),
+  academia 학계(교수·연구기관, 금융회사 보고서와 경제단체 입장문도), press 언론(사설·칼럼·기획기사)
 
 같은 사람·매체의 같은 기사, 또는 같은 날의 같은 사람은 건너뛴다. 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
 """
@@ -27,7 +31,8 @@ SECTIONS = [
     ("neutral", "지방이전 중립 및 신중", "찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다."),
     ("support", "지방이전 찬성", "본점 이전을 지지하거나, 한은도 이전의 예외가 될 수 없다고 본 의견이다."),
 ]
-KEYS = {"stance", "date", "org", "name", "overseas", "summary", "links"}
+GROUPS = [("politics", "정치인"), ("official", "관료"), ("bok", "한국은행"), ("academia", "학계"), ("press", "언론")]
+KEYS = {"stance", "group", "date", "org", "name", "overseas", "summary", "links"}
 MAX_SUMMARY = 220  # 전문을 옮기지 않고 요지만 싣는다
 
 
@@ -36,6 +41,8 @@ def check(x):
         raise ValueError(f"키가 다름: {sorted(set(x) ^ KEYS)}")
     if x["stance"] not in {s[0] for s in SECTIONS}:
         raise ValueError(f"stance: {x['stance']}")
+    if x["group"] not in {g[0] for g in GROUPS}:
+        raise ValueError(f"group: {x['group']}")
     dt.date.fromisoformat(x["date"])
     if not isinstance(x["overseas"], bool):
         raise ValueError("overseas 는 true/false")
@@ -77,31 +84,36 @@ def build(data):
     days = [dt.date.fromisoformat(x["date"]) for x in items]
     first, last = min(days), max(days)
     end = ko(last) if last.year == first.year else f"{last.year}년 {ko(last)}"
-    groups = {k: [x for x in items if x["stance"] == k] for k, _, _ in SECTIONS}
-    nav = "\n".join(f'<a class="{k}" href="#{k}">{t} <b>{len(groups[k])}</b></a>' for k, t, _ in SECTIONS)
-    out = []
+    nav, out = [], []
     for k, title, intro in SECTIONS:
-        out.append(f'<section id="{k}" class="{k}">\n<h2>{title} <small>{len(groups[k])}건</small></h2>\n<p class="intro">{intro}</p>')
-        for day in sorted({x["date"] for x in groups[k]}, reverse=True):
-            d = dt.date.fromisoformat(day)
-            head = ko(d) if d.year == first.year else f"{d.year}년 {ko(d)}"
-            week = "월화수목금토일"[d.weekday()]
-            out.append(f'<h3 id="{k}-{d:%Y%m%d}"><time datetime="{day}">{head} ({week})</time></h3>')
-            for x in groups[k]:
-                if x["date"] != day:
-                    continue
+        mine = [x for x in items if x["stance"] == k]
+        nav.append(f'<div class="card">\n<a class="stance" href="#{k}">{title} <b>{len(mine)}</b></a>\n<ul>')
+        out.append(f'<section id="{k}">\n<h2>{title} <small>{len(mine)}건</small></h2>\n<p class="intro">{intro}</p>')
+        for g, gname in GROUPS:
+            sub = sorted((x for x in mine if x["group"] == g), key=lambda x: x["date"], reverse=True)
+            if not sub:
+                nav.append(f'<li><span>{gname} <b>0</b></span></li>')
+                continue
+            nav.append(f'<li><a href="#{k}-{g}">{gname} <b>{len(sub)}</b></a></li>')
+            out.append(f'<h3 id="{k}-{g}">{gname} <small>{len(sub)}건</small></h3>')
+            for x in sub:
+                d = dt.date.fromisoformat(x["date"])
+                week = "월화수목금토일"[d.weekday()]
+                day = (ko(d) if d.year == first.year else f"{d.year}년 {ko(d)}") + f" ({week})"
                 tag = ' <span class="tag">해외</span>' if x["overseas"] else ""
                 links = " ".join(f'<a href="{e(b)}" target="_blank" rel="noopener">{e(a)}</a>' for a, b in x["links"])
-                out.append(f'<article>\n<h4><span class="org">{e(x["org"])}</span> {e(x["name"])}{tag}</h4>\n'
+                out.append(f'<article>\n<time datetime="{x["date"]}">{day}</time>\n'
+                           f'<h4><span class="org">{e(x["org"])}</span> {e(x["name"])}{tag}</h4>\n'
                            f'<p>{e(x["summary"])}</p>\n<p class="links"><span>원문·기사</span> {links}</p>\n</article>')
+        nav.append("</ul>\n</div>")
         out.append("</section>")
     page = TEMPLATE.read_text(encoding="utf-8")
     for key, val in {"PERIOD": f"{first.year}년 {ko(first)}부터 {end}까지", "STATUS": e(data["status"]),
-                     "NAV": nav, "BODY": "\n".join(out)}.items():
+                     "NAV": "\n".join(nav), "BODY": "\n".join(out)}.items():
         page = page.replace("{{" + key + "}}", val)
     PAGE.parent.mkdir(exist_ok=True)
     PAGE.write_text(page, encoding="utf-8", newline="\n")
-    print("쪽 생성:", ", ".join(f"{t} {len(groups[k])}" for k, t, _ in SECTIONS))
+    print("쪽 생성:", ", ".join(f"{t} {sum(x['stance'] == k for x in items)}" for k, t, _ in SECTIONS))
 
 
 def main():

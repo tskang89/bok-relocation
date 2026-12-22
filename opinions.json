@@ -3,6 +3,7 @@
  "items": [
   {
    "stance": "oppose",
+   "group": "politics",
    "date": "2026-12-22",
    "org": "무소속 국회의원",
    "name": "한동훈",
@@ -21,6 +22,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-22",
    "org": "서강대 명예교수 · 전 한국경제학회장",
    "name": "조장옥",
@@ -35,6 +37,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-22",
    "org": "경희대 명예교수",
    "name": "안재욱",
@@ -49,6 +52,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-22",
    "org": "서울대 경제학부 교수",
    "name": "안동현",
@@ -63,6 +67,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-22",
    "org": "한국은행 노동조합 위원장",
    "name": "강영대",
@@ -77,6 +82,7 @@
   },
   {
    "stance": "oppose",
+   "group": "politics",
    "date": "2026-12-21",
    "org": "서울특별시장",
    "name": "오세훈",
@@ -99,6 +105,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-21",
    "org": "트리니티칼리지 더블린 교수",
    "name": "다비데 로멜리",
@@ -113,6 +120,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-21",
    "org": "전 한국은행 총재",
    "name": "이창용",
@@ -127,6 +135,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-21",
    "org": "전 한국은행 총재",
    "name": "이성태",
@@ -141,6 +150,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-21",
    "org": "대구대 경제금융통상학과 교수",
    "name": "황진태",
@@ -155,6 +165,7 @@
   },
   {
    "stance": "oppose",
+   "group": "press",
    "date": "2026-12-21",
    "org": "천지일보",
    "name": "사설",
@@ -169,6 +180,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-20",
    "org": "피터슨국제경제연구소(PIIE) 선임연구위원 · 전 IMF 수석이코노미스트",
    "name": "모리스 옵스펠드",
@@ -187,6 +199,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-20",
    "org": "성균관대 교수 · 한국국제경제학회장",
    "name": "김성현",
@@ -201,6 +214,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-20",
    "org": "성균관대 법학전문대학원 명예교수",
    "name": "고동원",
@@ -215,6 +229,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-20",
    "org": "한성대 경제학과 교수",
    "name": "김상봉",
@@ -229,6 +244,7 @@
   },
   {
    "stance": "oppose",
+   "group": "press",
    "date": "2026-12-20",
    "org": "도민연합뉴스 칼럼",
    "name": "복광수",
@@ -243,6 +259,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-18",
    "org": "하버드대 교수 · 전 IMF 수석부총재",
    "name": "기타 고피나스",
@@ -261,6 +278,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-18",
    "org": "하버드대 교수 · 전 IMF 수석이코노미스트",
    "name": "케네스 로고프",
@@ -283,6 +301,7 @@
   },
   {
    "stance": "oppose",
+   "group": "academia",
    "date": "2026-12-18",
    "org": "씨티",
    "name": "보고서",
@@ -297,6 +316,7 @@
   },
   {
    "stance": "oppose",
+   "group": "politics",
    "date": "2026-12-18",
    "org": "국민의힘 정책위의장",
    "name": "임이자",
@@ -311,6 +331,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-18",
    "org": "한국은행 부총재보",
    "name": "Chang Cheong-soo",
@@ -325,6 +346,7 @@
   },
   {
    "stance": "oppose",
+   "group": "press",
    "date": "2026-12-18",
    "org": "아시아투데이",
    "name": "사설",
@@ -339,6 +361,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-17",
    "org": "전 한국은행 총재",
    "name": "이창용",
@@ -357,6 +380,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-17",
    "org": "전 한국은행 총재",
    "name": "이주열",
@@ -375,6 +399,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-17",
    "org": "전 한국은행 총재",
    "name": "박승",
@@ -389,6 +414,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-17",
    "org": "한국은행 조사국장",
    "name": "이동렬",
@@ -407,6 +433,7 @@
   },
   {
    "stance": "oppose",
+   "group": "press",
    "date": "2026-12-17",
    "org": "서울경제",
    "name": "사설",
@@ -421,6 +448,7 @@
   },
   {
    "stance": "oppose",
+   "group": "press",
    "date": "2026-12-17",
    "org": "매일경제",
    "name": "사설",
@@ -435,6 +463,7 @@
   },
   {
    "stance": "oppose",
+   "group": "press",
    "date": "2026-12-17",
    "org": "세계일보",
    "name": "사설",
@@ -449,6 +478,7 @@
   },
   {
    "stance": "oppose",
+   "group": "bok",
    "date": "2026-12-16",
    "org": "한국은행 총재",
    "name": "신현송",
@@ -463,6 +493,7 @@
   },
   {
    "stance": "support",
+   "group": "politics",
    "date": "2026-12-22",
    "org": "더불어민주당 원내대표",
    "name": "한병도",
@@ -477,6 +508,7 @@
   },
   {
    "stance": "support",
+   "group": "politics",
    "date": "2026-12-22",
    "org": "더불어민주당 국회의원",
    "name": "안도걸",
@@ -491,6 +523,7 @@
   },
   {
    "stance": "support",
+   "group": "academia",
    "date": "2026-12-22",
    "org": "인천대 경제학과 교수",
    "name": "양준호",
@@ -505,6 +538,7 @@
   },
   {
    "stance": "support",
+   "group": "press",
    "date": "2026-12-22",
    "org": "영남일보",
    "name": "사설",
@@ -519,6 +553,7 @@
   },
   {
    "stance": "support",
+   "group": "official",
    "date": "2026-12-21",
    "org": "청와대",
    "name": "관계자",
@@ -537,6 +572,7 @@
   },
   {
    "stance": "support",
+   "group": "press",
    "date": "2026-12-21",
    "org": "경북매일",
    "name": "기획기사",
@@ -551,6 +587,7 @@
   },
   {
    "stance": "support",
+   "group": "politics",
    "date": "2026-12-20",
    "org": "대통령",
    "name": "이재명",
@@ -569,6 +606,7 @@
   },
   {
    "stance": "support",
+   "group": "press",
    "date": "2026-12-20",
    "org": "중도일보",
    "name": "사설",
@@ -583,6 +621,7 @@
   },
   {
    "stance": "support",
+   "group": "press",
    "date": "2026-12-20",
    "org": "전남일보",
    "name": "사설",
@@ -597,6 +636,7 @@
   },
   {
    "stance": "support",
+   "group": "press",
    "date": "2026-12-20",
    "org": "연합뉴스 선임기자",
    "name": "한승호",
@@ -615,6 +655,7 @@
   },
   {
    "stance": "support",
+   "group": "academia",
    "date": "2026-12-19",
    "org": "세종상공회의소 · 한국여성경제인협회 세종지회",
    "name": "입장문 · 논평",
@@ -629,6 +670,7 @@
   },
   {
    "stance": "support",
+   "group": "politics",
    "date": "2026-12-18",
    "org": "대통령",
    "name": "이재명",
@@ -643,6 +685,7 @@
   },
   {
    "stance": "support",
+   "group": "politics",
    "date": "2026-12-18",
    "org": "세종특별자치시장",
    "name": "조상호",
@@ -657,6 +700,7 @@
   },
   {
    "stance": "support",
+   "group": "official",
    "date": "2026-12-18",
    "org": "재정경제부 1차관",
    "name": "권대영",
@@ -671,6 +715,7 @@
   },
   {
    "stance": "support",
+   "group": "press",
    "date": "2026-12-18",
    "org": "이세종경제",
    "name": "사설",
@@ -685,6 +730,7 @@
   },
   {
    "stance": "support",
+   "group": "politics",
    "date": "2026-12-17",
    "org": "더불어민주당 정책위의장",
    "name": "권칠승",
@@ -699,6 +745,7 @@
   },
   {
    "stance": "neutral",
+   "group": "academia",
    "date": "2026-12-22",
    "org": "연세대 경제학부 교수",
    "name": "최상엽",
@@ -713,6 +760,7 @@
   },
   {
    "stance": "neutral",
+   "group": "press",
    "date": "2026-12-22",
    "org": "CBS노컷뉴스 논설위원",
    "name": "이용문",
@@ -727,6 +775,7 @@
   },
   {
    "stance": "neutral",
+   "group": "academia",
    "date": "2026-12-21",
    "org": "UC버클리 석좌교수",
    "name": "배리 아이컨그린",
@@ -741,6 +790,7 @@
   },
   {
    "stance": "neutral",
+   "group": "academia",
    "date": "2026-12-21",
    "org": "한국외국어대 경제학부 교수",
    "name": "손종칠",
@@ -755,6 +805,7 @@
   },
   {
    "stance": "neutral",
+   "group": "academia",
    "date": "2026-12-21",
    "org": "인하대 파이낸스경영학과 교수",
    "name": "이민환",
@@ -769,6 +820,7 @@
   },
   {
    "stance": "neutral",
+   "group": "academia",
    "date": "2026-12-21",
    "org": "세종대 경영학부 교수",
    "name": "김대종",
@@ -783,6 +835,7 @@
   },
   {
    "stance": "neutral",
+   "group": "press",
    "date": "2026-12-21",
    "org": "헤럴드경제",
    "name": "사설",
@@ -797,6 +850,7 @@
   },
   {
    "stance": "neutral",
+   "group": "press",
    "date": "2026-12-21",
    "org": "한겨레",
    "name": "사설",
@@ -811,6 +865,7 @@
   },
   {
    "stance": "neutral",
+   "group": "academia",
    "date": "2026-12-20",
    "org": "서울신문",
    "name": "경제학자 7명 의견 종합",
@@ -825,6 +880,7 @@
   },
   {
    "stance": "neutral",
+   "group": "press",
    "date": "2026-12-20",
    "org": "시대신문",
    "name": "사설",
@@ -839,6 +895,7 @@
   },
   {
    "stance": "neutral",
+   "group": "press",
    "date": "2026-12-20",
    "org": "대경일보",
    "name": "사설",
@@ -853,6 +910,7 @@
   },
   {
    "stance": "neutral",
+   "group": "official",
    "date": "2026-12-19",
    "org": "국제결제은행(BIS)",
    "name": "공식 답변",
@@ -879,6 +937,7 @@
   },
   {
    "stance": "neutral",
+   "group": "press",
    "date": "2026-12-18",
    "org": "경향신문",
    "name": "사설",
@@ -893,6 +952,7 @@
   },
   {
    "stance": "neutral",
+   "group": "press",
    "date": "2026-12-18",
    "org": "한국일보",
    "name": "사설",
