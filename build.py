@@ -23,9 +23,9 @@ DATA = ROOT / "opinions.json"
 PAGE = ROOT / "_site" / "index.html"
 TEMPLATE = ROOT / "template.html"
 SECTIONS = [
-    ("support", "찬성", "본점 이전을 지지하거나, 한은도 이전의 예외가 될 수 없다고 본 의견이다."),
-    ("oppose", "반대", "본점 이전에 반대하거나, 협의 없는 이전 추진을 비판한 의견이다."),
-    ("neutral", "중립·신중", "찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다."),
+    ("oppose", "지방이전 반대", "본점 이전에 반대하거나, 협의 없는 이전 추진을 비판한 의견이다."),
+    ("neutral", "지방이전 중립 및 신중", "찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다."),
+    ("support", "지방이전 찬성", "본점 이전을 지지하거나, 한은도 이전의 예외가 될 수 없다고 본 의견이다."),
 ]
 KEYS = {"stance", "date", "org", "name", "overseas", "summary", "links"}
 MAX_SUMMARY = 220  # 전문을 옮기지 않고 요지만 싣는다
