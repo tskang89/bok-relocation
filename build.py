@@ -33,8 +33,8 @@ SECTIONS = [
     ("neutral", "지방이전 중립 및 신중", "찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다."),
     ("support", "지방이전 찬성", "본점 이전을 지지하거나, 한은도 이전의 예외가 될 수 없다고 본 의견이다."),
 ]
-GROUPS = [("politics", "정치인"), ("official", "관료"), ("bok", "한국은행"), ("academia", "학계"), ("press", "언론"),
-          ("overseas", "해외")]
+GROUPS = [("politics", "정치인"), ("official", "관료"), ("academia", "학계"), ("press", "언론"),
+          ("overseas", "해외"), ("bok", "한국은행")]
 KEYS = {"stance", "group", "date", "org", "name", "overseas", "summary", "links"}
 # 사람 이름이 아닌 name: 매체·기관명(org)을 앞에 보인다
 UNNAMED = {"사설", "칼럼", "기획기사", "보고서", "관계자", "공식 답변", "입장문 · 논평", "경제학자 7명 의견 종합"}

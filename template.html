@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>한국은행 지방이전 관련 각계 의견</title>
-<meta name="description" content="한국은행 본점의 지방 이전을 둘러싼 국내외 인사와 언론의 의견을 반대, 중립 및 신중, 찬성으로 나누고 정치인, 관료, 한국은행, 학계, 언론, 해외별로 정리한다.">
+<meta name="description" content="한국은행 본점의 지방 이전을 둘러싼 국내외 인사와 언론의 의견을 반대, 중립 및 신중, 찬성으로 나누고 정치인, 관료, 학계, 언론, 해외, 한국은행별로 정리한다.">
 <meta property="og:title" content="한국은행 지방이전 관련 각계 의견">
-<meta property="og:description" content="국내외 인사와 언론의 의견을 반대, 중립 및 신중, 찬성으로 나누고 정치인, 관료, 한국은행, 학계, 언론, 해외별로 정리한다.">
+<meta property="og:description" content="국내외 인사와 언론의 의견을 반대, 중립 및 신중, 찬성으로 나누고 정치인, 관료, 학계, 언론, 해외, 한국은행별로 정리한다.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f3a5f'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h10' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -21,6 +21,8 @@ h1 { margin: 0 0 1.2rem; color: var(--head); font-size: clamp(1.6rem, 5vw, 2.15r
 .note { padding: 1rem 1.2rem; border-radius: 8px; background: #f7f8fa; color: var(--muted); font-size: 0.94rem; }
 .note p { margin: 0 0 0.6rem; }
 .note p:last-child { margin: 0; }
+.note summary { color: var(--navy); font-weight: 600; cursor: pointer; }
+.note details p { margin-top: 0.5rem; }
 nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; max-width: 50rem; margin: 1.2rem auto 0; padding: 0 1.25rem; }
 .card { padding: 0.9rem 1rem; border: 1px solid var(--navy); border-radius: 8px; }
 nav a { color: var(--navy); text-decoration: none; }
@@ -44,7 +46,27 @@ article p { margin: 0 0 0.35rem; }
 .links span { margin-right: 0.4rem; color: var(--muted); }
 .links a { margin-right: 0.7rem; color: var(--link); font-weight: 600; }
 footer { padding-top: 2rem; padding-bottom: 3rem; color: var(--muted); font-size: 0.9rem; }
-@media (max-width: 40rem) { nav { grid-template-columns: 1fr; } nav ul { display: flex; flex-wrap: wrap; gap: 0 1rem; } nav li > * { gap: 0.3rem; } }
+@media (max-width: 40rem) {
+  body { font-size: 1.06rem; }
+  header, main, footer { padding-left: 1rem; padding-right: 1rem; }
+  header { padding-top: 1.5rem; }
+  h1 { margin-bottom: 0.9rem; font-size: 1.5rem; }
+  .note { padding: 0.8rem 1rem; }
+  nav { grid-template-columns: 1fr; gap: 0.7rem; margin-top: 0.9rem; padding: 0 1rem; }
+  .card { padding: 0.35rem 0.9rem 0.8rem; }
+  .stance { align-items: center; min-height: 2.75rem; font-size: 1.08rem; }
+  nav ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; margin: 0; padding-top: 0.6rem; }
+  nav li:has(span) { display: none; }
+  nav li a { justify-content: center; align-items: center; gap: 0.35rem; min-height: 2.75rem; border-radius: 8px; background: #eef2f7; }
+  h2 { margin-top: 2.2rem; font-size: 1.35rem; }
+  article { padding: 1.05rem 0; }
+  .org { display: block; margin: 0; font-size: 0.95rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+  .links span { display: none; }
+  .links a { display: inline-flex; align-items: center; min-height: 2.75rem; margin: 0; padding: 0 0.95rem; border: 1px solid #c9d3e0; border-radius: 8px; text-decoration: none; }
+  .top { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  footer { padding-bottom: 5rem; }
+}
 </style>
 </head>
 <body id="top">
@@ -52,8 +74,11 @@ footer { padding-top: 2rem; padding-bottom: 3rem; color: var(--muted); font-size
 <h1>한국은행 지방이전 관련 각계 의견</h1>
 <div class="note">
 <p>{{PERIOD}} 나온 의견을 모았다. {{STATUS}}</p>
+<details>
+<summary>정리 기준</summary>
 <p>날짜는 발언일이나 게재일(한국 시간)을 따랐고 최근 것부터 적었다. 저작권을 고려해 전문 대신 요지를 싣고 원문이나 보도 기사로 연결했다. 찬반 구분은 글의 전체 취지를 보고 편집자가 나눈 것이다.</p>
 <p>선출직과 정당 인사는 정치인, 정부 관계자는 관료, 한국은행 전·현직과 노동조합은 한국은행으로 묶었다. 외국 학자와 국제기구, 외국 금융회사는 해외로 모았고, 국내 경제단체 입장문은 학계에 넣었다.</p>
+</details>
 </div>
 </header>
 <nav aria-label="메뉴">
