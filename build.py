@@ -4,7 +4,7 @@
   python build.py --add new.json  새 항목을 검사해 넣고 페이지를 다시 만든다
 
 항목 꼴(new.json 은 이 항목들의 목록):
-  {"stance": "oppose|neutral|support", "group": "politics|official|bok|academia|press|overseas",
+  {"stance": "oppose|neutral|support", "group": "politics|official|bok|academia|press|sejong|overseas",
    "date": "2026-12-23", "org": "소속기관·직함",
    "name": "이름(사설이면 '사설')", "overseas": false, "summary": "요지",
    "links": [["매체명", "https://..."]]}
@@ -15,6 +15,7 @@ stance 는 요지가 아니라 원문 전체를 읽고 정한다.
   neutral 정부와 한은을 함께 비판하거나, 양쪽 근거를 모두 인정하거나, 절충안을 내거나, 찬반을 밝히지 않은 것
 group: politics 정치인(선출직·정당), official 관료(정부·청와대), bok 한국은행(전·현직, 노조),
   academia 학계(국내 교수·연구기관, 국내 금융회사 보고서와 경제단체 입장문도), press 언론(사설·칼럼·기획기사),
+  sejong 세종시(세종시장·시청·시의회와 세종 지역 경제·시민단체. 정치인·학계가 아니라 여기로. 세종대는 해당 없음),
   overseas 해외(외국 학자·국제기구·외국 금융회사와 언론). overseas 가 true 이면 group 은 반드시 overseas 로 적는다
 
 화면에는 이름을 앞에, 소속을 뒤에 쓴다. name 이 UNNAMED 에 있으면(사설 등) 매체·기관명이 앞에 온다.
@@ -37,7 +38,7 @@ SECTIONS = [
     ("neutral", "지방이전 중립 및 신중", "찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다."),
     ("support", "지방이전 찬성", "본점 이전을 지지하거나, 한은도 예외가 될 수 없다고 보거나, 이전 반대 논거를 반박한 의견이다."),
 ]
-GROUPS = [("politics", "정치인"), ("official", "관료"), ("academia", "학계"), ("press", "언론"),
+GROUPS = [("politics", "정치인"), ("official", "관료"), ("academia", "학계"), ("press", "언론"), ("sejong", "세종시"),
           ("overseas", "해외"), ("bok", "한국은행")]
 KEYS = {"stance", "group", "date", "org", "name", "overseas", "summary", "links"}
 # 사람 이름이 아닌 name: 매체·기관명(org)을 앞에 보인다
