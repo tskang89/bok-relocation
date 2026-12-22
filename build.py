@@ -13,6 +13,7 @@ group: politics 정치인(선출직·정당), official 관료(정부·청와대)
   academia 학계(국내 교수·연구기관, 국내 금융회사 보고서와 경제단체 입장문도), press 언론(사설·칼럼·기획기사),
   overseas 해외(외국 학자·국제기구·외국 금융회사와 언론). overseas 가 true 이면 group 은 반드시 overseas 로 적는다
 
+화면에는 이름을 앞에, 소속을 뒤에 쓴다. name 이 UNNAMED 에 있으면(사설 등) 매체·기관명이 앞에 온다.
 같은 사람·매체의 같은 기사, 또는 같은 날의 같은 사람은 건너뛴다. 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
 """
 import argparse
@@ -35,6 +36,8 @@ SECTIONS = [
 GROUPS = [("politics", "정치인"), ("official", "관료"), ("bok", "한국은행"), ("academia", "학계"), ("press", "언론"),
           ("overseas", "해외")]
 KEYS = {"stance", "group", "date", "org", "name", "overseas", "summary", "links"}
+# 사람 이름이 아닌 name: 매체·기관명(org)을 앞에 보인다
+UNNAMED = {"사설", "칼럼", "기획기사", "보고서", "관계자", "공식 답변", "입장문 · 논평", "경제학자 7명 의견 종합"}
 MAX_SUMMARY = 220  # 전문을 옮기지 않고 요지만 싣는다
 
 
@@ -105,8 +108,9 @@ def build(data):
                 week = "월화수목금토일"[d.weekday()]
                 day = (ko(d) if d.year == first.year else f"{d.year}년 {ko(d)}") + f" ({week})"
                 links = " ".join(f'<a href="{e(b)}" target="_blank" rel="noopener">{e(a)}</a>' for a, b in x["links"])
+                lead, rest = (x["org"], x["name"]) if x["name"] in UNNAMED else (x["name"], x["org"])
                 out.append(f'<article>\n<time datetime="{x["date"]}">{day}</time>\n'
-                           f'<h4><span class="org">{e(x["org"])}</span> {e(x["name"])}</h4>\n'
+                           f'<h4>{e(lead)} <span class="org">{e(rest)}</span></h4>\n'
                            f'<p>{e(x["summary"])}</p>\n<p class="links"><span>원문·기사</span> {links}</p>\n</article>')
         nav.append("</ul>\n</div>")
         out.append("</section>")
