@@ -4,13 +4,14 @@
   python build.py --add new.json  새 항목을 검사해 넣고 페이지를 다시 만든다
 
 항목 꼴(new.json 은 이 항목들의 목록):
-  {"stance": "oppose|neutral|support", "group": "politics|official|bok|academia|press",
+  {"stance": "oppose|neutral|support", "group": "politics|official|bok|academia|press|overseas",
    "date": "2026-12-23", "org": "소속기관·직함",
    "name": "이름(사설이면 '사설')", "overseas": false, "summary": "요지",
    "links": [["매체명", "https://..."]]}
 
-group: politics 정치인(선출직·정당), official 관료(정부·청와대, 국제기구), bok 한국은행(전·현직, 노조),
-  academia 학계(교수·연구기관, 금융회사 보고서와 경제단체 입장문도), press 언론(사설·칼럼·기획기사)
+group: politics 정치인(선출직·정당), official 관료(정부·청와대), bok 한국은행(전·현직, 노조),
+  academia 학계(국내 교수·연구기관, 국내 금융회사 보고서와 경제단체 입장문도), press 언론(사설·칼럼·기획기사),
+  overseas 해외(외국 학자·국제기구·외국 금융회사와 언론). overseas 가 true 이면 group 은 반드시 overseas 로 적는다
 
 같은 사람·매체의 같은 기사, 또는 같은 날의 같은 사람은 건너뛴다. 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
 """
@@ -31,7 +32,8 @@ SECTIONS = [
     ("neutral", "지방이전 중립 및 신중", "찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다."),
     ("support", "지방이전 찬성", "본점 이전을 지지하거나, 한은도 이전의 예외가 될 수 없다고 본 의견이다."),
 ]
-GROUPS = [("politics", "정치인"), ("official", "관료"), ("bok", "한국은행"), ("academia", "학계"), ("press", "언론")]
+GROUPS = [("politics", "정치인"), ("official", "관료"), ("bok", "한국은행"), ("academia", "학계"), ("press", "언론"),
+          ("overseas", "해외")]
 KEYS = {"stance", "group", "date", "org", "name", "overseas", "summary", "links"}
 MAX_SUMMARY = 220  # 전문을 옮기지 않고 요지만 싣는다
 
@@ -46,6 +48,8 @@ def check(x):
     dt.date.fromisoformat(x["date"])
     if not isinstance(x["overseas"], bool):
         raise ValueError("overseas 는 true/false")
+    if x["overseas"] != (x["group"] == "overseas"):
+        raise ValueError(f"overseas 와 group 이 맞지 않음: {x['name']}")
     for k in ("org", "name", "summary"):
         if not x[k].strip() or re.search(r"[\[\]{}<>\n]", x[k]):
             raise ValueError(f"{k} 가 비었거나 쓸 수 없는 글자가 있음: {x[k]!r}")
@@ -100,10 +104,9 @@ def build(data):
                 d = dt.date.fromisoformat(x["date"])
                 week = "월화수목금토일"[d.weekday()]
                 day = (ko(d) if d.year == first.year else f"{d.year}년 {ko(d)}") + f" ({week})"
-                tag = ' <span class="tag">해외</span>' if x["overseas"] else ""
                 links = " ".join(f'<a href="{e(b)}" target="_blank" rel="noopener">{e(a)}</a>' for a, b in x["links"])
                 out.append(f'<article>\n<time datetime="{x["date"]}">{day}</time>\n'
-                           f'<h4><span class="org">{e(x["org"])}</span> {e(x["name"])}{tag}</h4>\n'
+                           f'<h4><span class="org">{e(x["org"])}</span> {e(x["name"])}</h4>\n'
                            f'<p>{e(x["summary"])}</p>\n<p class="links"><span>원문·기사</span> {links}</p>\n</article>')
         nav.append("</ul>\n</div>")
         out.append("</section>")

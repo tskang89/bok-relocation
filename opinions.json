@@ -105,7 +105,7 @@
   },
   {
    "stance": "oppose",
-   "group": "academia",
+   "group": "overseas",
    "date": "2026-12-21",
    "org": "트리니티칼리지 더블린 교수",
    "name": "다비데 로멜리",
@@ -180,7 +180,7 @@
   },
   {
    "stance": "oppose",
-   "group": "academia",
+   "group": "overseas",
    "date": "2026-12-20",
    "org": "피터슨국제경제연구소(PIIE) 선임연구위원 · 전 IMF 수석이코노미스트",
    "name": "모리스 옵스펠드",
@@ -259,7 +259,7 @@
   },
   {
    "stance": "oppose",
-   "group": "academia",
+   "group": "overseas",
    "date": "2026-12-18",
    "org": "하버드대 교수 · 전 IMF 수석부총재",
    "name": "기타 고피나스",
@@ -278,7 +278,7 @@
   },
   {
    "stance": "oppose",
-   "group": "academia",
+   "group": "overseas",
    "date": "2026-12-18",
    "org": "하버드대 교수 · 전 IMF 수석이코노미스트",
    "name": "케네스 로고프",
@@ -301,7 +301,7 @@
   },
   {
    "stance": "oppose",
-   "group": "academia",
+   "group": "overseas",
    "date": "2026-12-18",
    "org": "씨티",
    "name": "보고서",
@@ -775,7 +775,7 @@
   },
   {
    "stance": "neutral",
-   "group": "academia",
+   "group": "overseas",
    "date": "2026-12-21",
    "org": "UC버클리 석좌교수",
    "name": "배리 아이컨그린",
@@ -910,7 +910,7 @@
   },
   {
    "stance": "neutral",
-   "group": "official",
+   "group": "overseas",
    "date": "2026-12-19",
    "org": "국제결제은행(BIS)",
    "name": "공식 답변",
