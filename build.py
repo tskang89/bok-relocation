@@ -103,31 +103,36 @@ def build(data):
     days = [dt.date.fromisoformat(x["date"]) for x in items]
     first, last = min(days), max(days)
     end = ko(last) if last.year == first.year else f"{last.year}년 {ko(last)}"
-    nav, out = [], []
+    nav, out, tabs, ratio = [], [], [], []
     for k, title, intro in SECTIONS:
         mine = [x for x in items if x["stance"] == k]
-        nav.append(f'<div class="card">\n<a class="stance" href="#{k}">{title} <b>{len(mine)}</b></a>\n<ul>')
-        out.append(f'<section id="{k}">\n<h2>{title} <small>{len(mine)}건</small></h2>\n<p class="intro">{intro}</p>')
+        tabs.append(f'<a class="{k}" href="#{k}">{title.removeprefix("지방이전 ")} <b>{len(mine)}</b></a>')
+        ratio.append(f'<i class="{k}" style="flex: {len(mine)}"></i>')
+        nav.append(f'<div class="{k}">\n<a class="stance" href="#{k}">{title} <b>{len(mine)}</b></a>\n<ul>')
+        out.append(f'<section id="{k}" class="{k}">\n<h2>{title} <small>{len(mine)}건</small></h2>\n<p class="intro">{intro}</p>')
         for g, gname in GROUPS:
             sub = sorted((x for x in mine if x["group"] == g), key=lambda x: x["date"], reverse=True)
             if not sub:
                 nav.append(f'<li><span>{gname} <b>0</b></span></li>')
                 continue
             nav.append(f'<li><a href="#{k}-{g}">{gname} <b>{len(sub)}</b></a></li>')
-            out.append(f'<h3 id="{k}-{g}">{gname} <small>{len(sub)}건</small></h3>')
+            out.append(f'<div class="group" id="{k}-{g}">\n<h3>{gname} <small>{len(sub)}건</small></h3>\n<div>')
             for x in sub:
                 d = dt.date.fromisoformat(x["date"])
                 week = "월화수목금토일"[d.weekday()]
                 day = (ko(d) if d.year == first.year else f"{d.year}년 {ko(d)}") + f" ({week})"
                 links = " ".join(f'<a href="{e(b)}" target="_blank" rel="noopener">{e(a)}</a>' for a, b in x["links"])
                 lead, rest = (x["org"], x["name"]) if x["name"] in UNNAMED else (x["name"], x["org"])
-                out.append(f'<article>\n<time datetime="{x["date"]}">{day}</time>\n'
-                           f'<h4>{e(lead)} <span class="org">{e(rest)}</span></h4>\n'
-                           f'<p>{e(x["summary"])}</p>\n<p class="links"><span>원문·기사</span> {links}</p>\n</article>')
+                out.append(f'<article>\n<div class="who">\n<h4>{e(lead)} <span class="org">{e(rest)}</span></h4>\n'
+                           f'<time datetime="{x["date"]}">{day}</time>\n</div>\n'
+                           f'<p>{e(x["summary"])}</p>\n<p class="links"><span class="vh">원문·기사</span> {links}</p>\n</article>')
+            out.append("</div>\n</div>")
         nav.append("</ul>\n</div>")
         out.append("</section>")
     page = TEMPLATE.read_text(encoding="utf-8")
     for key, val in {"PERIOD": f"{first.year}년 {ko(first)}부터 {end}까지", "STATUS": e(data["status"]),
+                     "TOTAL": str(len(items)), "TABS": "\n".join(tabs),
+                     "RATIO": f'<div class="ratio" aria-hidden="true">{"".join(ratio)}</div>',
                      "NAV": "\n".join(nav), "BODY": "\n".join(out)}.items():
         page = page.replace("{{" + key + "}}", val)
     PAGE.parent.mkdir(exist_ok=True)
