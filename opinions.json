@@ -1096,6 +1096,149 @@
      "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905545"
     ]
    ]
+  },
+  {
+   "stance": "neutral",
+   "group": "press",
+   "date": "2026-12-22",
+   "org": "코리아헤럴드",
+   "name": "사설",
+   "overseas": false,
+   "summary": "총재도 충분히 알지 못한 일방적 추진을 가장 큰 문제로 꼽고, 이전의 균형발전 효과와 비용을 객관적으로 따지라고 했다. 한은의 반발이 모두 정당한 것은 아니라며 업무 차질의 구체적 근거를 내놓으라고도 했다.",
+   "links": [
+    [
+     "코리아헤럴드",
+     "https://www.koreaherald.com/article/10976359"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "press",
+   "date": "2026-12-18",
+   "org": "코리아타임스",
+   "name": "사설",
+   "overseas": false,
+   "summary": "한은과 협의하지 않은 국토교통부의 절차는 잘못이라고 비판했다. 다만 소재지가 독립성과 신인도를 좌우한다는 한은의 논거는 설득력이 약하고, 집단행동도 정당화되기 어렵다고 했다.",
+   "links": [
+    [
+     "코리아타임스",
+     "https://www.koreatimes.co.kr/opinion/editorial/20261218/ed-bok-relocation-right-to-be-angry-wrong-to-strike"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "press",
+   "date": "2026-12-17",
+   "org": "한국경제",
+   "name": "사설",
+   "overseas": false,
+   "summary": "독립성은 정책 결정에 대한 외부 간섭을 막는 제도로 보장되는 것이지 서울 잔류를 뜻하지 않는다고 했다. 한은이 감정적 대응 대신 객관적 자료를 제시해야 하며, 논의 자체를 막으면 기득권 지키기로 비칠 것이라고 지적했다.",
+   "links": [
+    [
+     "한국경제",
+     "https://www.hankyung.com/article/2026121772161"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "academia",
+   "date": "2026-12-22",
+   "org": "숙명여대 경제학부 명예교수",
+   "name": "신세돈",
+   "overseas": false,
+   "summary": "기고. 1차 이전의 성과를 볼 때 공공기관 이전만으로는 균형발전이 보장되지 않는다고 했다. 한은이 금융 중심지를 떠나면 금융위기 때 유동성 공급 등 긴급 대응이 늦어질 수 있다고 우려했다.",
+   "links": [
+    [
+     "문화일보",
+     "https://www.munhwa.com/article/11640431"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "overseas",
+   "date": "2026-12-17",
+   "org": "블룸버그 이코노믹스 이코노미스트",
+   "name": "권효성",
+   "overseas": true,
+   "summary": "보고서. 이전 논의가 당장 통화정책을 바꾸지는 않겠지만, 한은 협의나 국회 승인 전에 확정된 일처럼 다루면 신뢰가 훼손될 수 있다고 했다. 정치적 금리 인하 우려가 커지면 원화 약세와 채권 위험 프리미엄 상승이 따를 수 있다고 봤다.",
+   "links": [
+    [
+     "헤럴드경제",
+     "https://biz.heraldcorp.com/article/10973836"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-19",
+   "org": "국민의힘 원내대표",
+   "name": "정점식",
+   "overseas": false,
+   "summary": "페이스북 글. 지방 이전에 협조하라는 대통령의 당부를 고려인을 강제 이주시킨 스탈린에 빗대 비판했다. 정주 여건 개선과 정착 지원을 챙기며 직원들을 설득해야 한다고 했다.",
+   "links": [
+    [
+     "노컷뉴스",
+     "https://www.nocutnews.co.kr/news/6624396"
+    ],
+    [
+     "서울경제",
+     "https://www.sedaily.com/article/20128822"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-18",
+   "org": "국민의힘 국회의원 · 재정경제기획위원회 간사",
+   "name": "배준영",
+   "overseas": false,
+   "summary": "전화 인터뷰. 한은 이전 여부는 중앙은행 스스로 판단해야 하며 정부가 협의 없이 정할 일이 아니라고 했다. 재경위 전체회의에서 추진 경위를 보고받고 따져야 한다고 주장했다.",
+   "links": [
+    [
+     "헤럴드경제",
+     "https://biz.heraldcorp.com/article/10974144"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "sejong",
+   "date": "2026-12-20",
+   "org": "세종 시민사회단체 연대기구",
+   "name": "행정수도특별법 범국민대책위원회",
+   "overseas": false,
+   "summary": "논평. 이전 방침이 공식 발표되기도 전에 한은이 집단행동으로 정부를 압박하는 것은 부적절하다고 비판했다. 균형발전의 요구 앞에서 한은만 예외일 수 없으며, 거친 반발은 기득권 지키기로 비칠 수 있다고 했다.",
+   "links": [
+    [
+     "헤럴드경제",
+     "https://biz.heraldcorp.com/article/10975203"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "academia",
+   "date": "2026-12-22",
+   "org": "전국 시민단체",
+   "name": "지역순환경제전국네트워크",
+   "overseas": false,
+   "summary": "성명. 통화정책의 독립성과 서울 입지는 별개의 문제라며 본점의 지방 이전을 지지했다. 조사·연구·통계 등의 기능도 전국 권역에 나누어 배치하고 지역본부의 권한을 강화하자고 제안했다.",
+   "links": [
+    [
+     "울산저널",
+     "https://www.usjournal.kr/news/newsview.php?ncode=1065614245847558"
+    ],
+    [
+     "고양신문",
+     "https://www.mygoyang.com/news/articleView.html?idxno=91798"
+    ]
+   ]
   }
  ]
 }
