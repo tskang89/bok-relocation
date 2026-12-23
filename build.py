@@ -148,7 +148,7 @@ def build(data):
         nav.append("</ul>\n</div>")
         out.append("</section>")
     page = TEMPLATE.read_text(encoding="utf-8")
-    for key, val in {"PERIOD": f"{first.year}년 {ko(first)}부터 {end}까지", "STATUS": e(data["status"]),
+    for key, val in {"PERIOD": f"{first.year}년 {ko(first)}부터 {end}까지", "STATUS": re.sub(r"__(.+?)__", r"<u>\1</u>", e(data["status"])),
                      "TOTAL": str(len(items)), "TABS": "\n".join(tabs),
                      "RATIO": f'<div class="ratio" aria-hidden="true">{"".join(ratio)}</div>',
                      "NAV": "\n".join(nav), "BODY": "\n".join(out)}.items():
@@ -163,7 +163,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--add", type=Path)
     ap.add_argument("--update", type=Path)
-    ap.add_argument("--status", help="머리 안내의 진행 상황 문장을 바꾼다")
+    ap.add_argument("--status", help="머리 안내의 진행 상황 문장을 바꾼다. __밑줄__ 로 강조한다")
     a = ap.parse_args()
     data = json.loads(DATA.read_text(encoding="utf-8"))
     for x in data["items"]:
