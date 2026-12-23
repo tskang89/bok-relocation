@@ -7,4 +7,4 @@
 - `build.py`: 새 항목을 검사해 넣고(`--add new.json`) `_site/index.html` 을 만든다. 항목 꼴은 파일 머리말 참조.
 - `template.html`: 화면 틀과 서식.
 
-`main` 에 푸시하면 GitHub Actions 가 페이지를 만들어 배포한다. 매시간(운영 PC가 켜져 있을 때) 새 의견을 찾아 추가한다.
+`main` 에 푸시하면 GitHub Actions 가 페이지를 만들어 배포한다. 하루 두 번(운영 PC 시각 오전 6시와 오후 6시) 새 의견을 찾아 추가한다.
