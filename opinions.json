@@ -1,5 +1,5 @@
 {
- "status": "정부의 제2차 공공기관 지방 이전 계획은 12월 23일 발표될 예정이다.",
+ "status": "정부는 12월 23일 제2차 공공기관 지방이전 계획을 발표하고 한국은행을 세종 이전 대상에 포함했다. 이전 시기와 범위, 한국은행법 개정은 한국은행과 협의해 정하기로 했다.",
  "items": [
   {
    "stance": "oppose",
@@ -1237,6 +1237,258 @@
     [
      "고양신문",
      "https://www.mygoyang.com/news/articleView.html?idxno=91798"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "official",
+   "date": "2026-12-23",
+   "org": "국무총리",
+   "name": "한성숙",
+   "overseas": false,
+   "summary": "제2차 공공기관 지방이전 계획 발표 담화. 균형성장은 더 미룰 수 없는 과제라며 174개 기관의 이전을 추진하겠다고 했다. 한국은행처럼 면밀한 고려가 필요한 기관은 상황에 따라 협의해 추진하겠다고 밝혔다.",
+   "links": [
+    [
+     "한국일보",
+     "https://www.hankookilbo.com/news/article/A2026122309580004549"
+    ],
+    [
+     "파이낸셜뉴스",
+     "https://www.fnnews.com/news/202612230957081327"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "official",
+   "date": "2026-12-23",
+   "org": "국토교통부 장관",
+   "name": "홍지선",
+   "overseas": false,
+   "summary": "발표 브리핑. 한은의 세종 이전은 중앙은행의 상징성과 독자성을 감안해 행정수도 완성과 연계하되 추이를 보며 진행하겠다고 했다. 이전 시기와 범위, 한국은행법 개정은 한은과 협의하겠다고 밝혔다.",
+   "links": [
+    [
+     "이데일리",
+     "https://www.edaily.co.kr/News/Read?newsId=03204566645681472&mediaCodeNo=257"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "bok",
+   "date": "2026-12-23",
+   "org": "한국은행 노동조합 부위원장",
+   "name": "이진국",
+   "overseas": false,
+   "summary": "발표 직전 집회 발언. 정부가 결정 경위를 한마디도 설명하지 않았다며 제대로 검토하지 않은 증거라고 비판했다. 자주성과 독립성이 사라지면 중앙은행은 의미를 잃는다고도 했다.",
+   "links": [
+    [
+     "이데일리",
+     "https://www.edaily.co.kr/News/Read?newsId=03011046645681472&mediaCodeNo=257"
+    ],
+    [
+     "연합뉴스",
+     "https://www.yna.co.kr/view/AKR20261223040800002"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "bok",
+   "date": "2026-12-22",
+   "org": "한국은행 노동조합",
+   "name": "16개 지역본부 지부",
+   "overseas": false,
+   "summary": "21~22일 지부별 임시총회에서 본점의 졸속 이전에 반대하는 공동성명 채택 안건을 모두 가결했다. 노조는 반대의 본질이 지방 근무 기피나 기관 이기주의가 아님을 확인한 결의라고 설명했다.",
+   "links": [
+    [
+     "조세일보",
+     "http://www.joseilbo.com/news/htmls/2026/12/20261223582432.html"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "academia",
+   "date": "2026-12-22",
+   "org": "전국 18개 시민단체 연대기구",
+   "name": "참여자치지역운동연대",
+   "overseas": false,
+   "summary": "논평. 공식 발표 전부터 장외투쟁으로 지방이전을 막으려는 것은 조직이기주의라고 비판하고, 한은의 과거 보고서와 어긋난다고 지적했다. 정부에는 이주 직원의 주거 등 정착 대책을 주문했다.",
+   "links": [
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261222_0003919356"
+    ],
+    [
+     "대전일보",
+     "https://www.daejonilbo.com/news/articleView.html?idxno=2322531"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "overseas",
+   "date": "2026-12-22",
+   "org": "영국 버밍엄대 정치경제학 교수",
+   "name": "폴 루이스",
+   "overseas": true,
+   "summary": "이메일 인터뷰. 영란은행의 런던 밖 이전을 제시했던 연구자다. 위치가 독립성에 주는 영향은 알기 어렵고 숙련 인력 유지가 더 현실적인 문제라고 했다. 금융 기반이 없는 곳으로 옮기는 일은 훨씬 어려워 철저한 사전 계획이 필요하다고 봤다.",
+   "links": [
+    [
+     "경향신문",
+     "https://www.khan.co.kr/article/202612221712001"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "press",
+   "date": "2026-12-22",
+   "org": "CBS노컷뉴스 기자",
+   "name": "정재훈",
+   "overseas": false,
+   "summary": "문답 형식의 기획기사. 한은은 정부 지분이 없는 독립기관이고, 과거 보고서는 일반 공공기관의 거점도시 이전을 다룬 것이라며 ‘내로남불’ 비판을 반박했다. 이전 비용과 위기 대응 문제도 짚었다.",
+   "links": [
+    [
+     "노컷뉴스",
+     "https://www.nocutnews.co.kr/news/6625238"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "academia",
+   "date": "2026-12-21",
+   "org": "동국대 경제학과 교수",
+   "name": "지인엽",
+   "overseas": false,
+   "summary": "칼럼. 연준은 기능을 여러 법인과 지역에 나눈 조직이어서 한은 본점과 직접 비교하기 어렵다고 했다. 균형발전의 편익과 독립성·책무 수행에 미칠 영향을 함께 평가해야 한다고 주문했다.",
+   "links": [
+    [
+     "아시아투데이",
+     "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008720"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "press",
+   "date": "2026-12-21",
+   "org": "중앙일보",
+   "name": "사설",
+   "overseas": false,
+   "summary": "정책 공조 차원에서 이전을 검토할 여지는 있지만 충분히 숙의했는지 의문이라고 했다. 일방적 추진은 독립성에 의구심을 부른다고 지적하고, 한은에도 구체적인 이전 불가 사유를 제시하라고 했다.",
+   "links": [
+    [
+     "중앙일보",
+     "https://www.joongang.co.kr/article/25489254"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "press",
+   "date": "2026-12-21",
+   "org": "이데일리",
+   "name": "사설",
+   "overseas": false,
+   "summary": "세종을 행정중심도시로 키우려는 노력은 정당하지만 당사자 의견 수렴이 부실했다며 밀어붙이기를 경계했다. 한은에는 감정적 대응을 접고 서울에 남아야 할 이유를 논리적으로 설득하라고 했다.",
+   "links": [
+    [
+     "이데일리",
+     "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01141446645680816"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "press",
+   "date": "2026-12-21",
+   "org": "한겨레 논설위원",
+   "name": "이정애",
+   "overseas": false,
+   "summary": "칼럼. 행정수도에 본부를 둔 미국·캐나다의 예를 들며 소재지 때문에 독립성이 침해된다는 주장의 설득력에 의문을 나타냈다. 중앙은행 독립성이 서울 본점을 지키는 방패막이로 쓰여서는 안 된다고 했다.",
+   "links": [
+    [
+     "한겨레",
+     "https://www.hani.co.kr/arti/opinion/column/1292994.html"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "press",
+   "date": "2026-12-20",
+   "org": "경향신문 논설위원",
+   "name": "김민아",
+   "overseas": false,
+   "summary": "칼럼. 한은의 독립성은 존중해야 하지만 본점의 위치와는 별다른 상관관계가 없다고 했다. 수도권 집중의 폐해를 지적해 온 한은의 태도 변화와 총재의 거친 비유를 비판했다.",
+   "links": [
+    [
+     "경향신문",
+     "https://www.khan.co.kr/article/202612201816001"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "press",
+   "date": "2026-12-20",
+   "org": "한국경제 수석논설위원",
+   "name": "이심기",
+   "overseas": false,
+   "summary": "칼럼. 독일·호주·스위스·미국의 중앙은행 소재지 결정 사례를 소개했다. 반드시 금융 중심지에 있어야 한다는 원칙은 없지만, 각국이 오랜 숙의를 거친 데는 이유가 있다고 했다.",
+   "links": [
+    [
+     "한국경제",
+     "https://www.hankyung.com/article/2026122012801"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "press",
+   "date": "2026-12-18",
+   "org": "조선일보",
+   "name": "사설",
+   "overseas": false,
+   "summary": "사전 협의 없는 정부의 졸속 추진을 비판하면서, 정치 구호와 파업을 앞세운 한은의 대응도 무책임하다고 했다. 독립성은 본점이 서울에 있다고 지켜지는 것이 아니라며 공론장의 토론을 주문했다.",
+   "links": [
+    [
+     "네이트(조선일보 게재본)",
+     "https://m.news.nate.com/view/20261218n00042"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "press",
+   "date": "2026-12-17",
+   "org": "문화일보",
+   "name": "사설",
+   "overseas": false,
+   "summary": "한은은 일반 공공기관이 아니며 서울을 떠나면 시장 접근성과 위기 대응에 차질이 생길 수 있다고 했다. 중앙은행을 행정수도 완성의 도구로 삼아서는 안 된다고 비판했다.",
+   "links": [
+    [
+     "문화일보",
+     "https://www.munhwa.com/article/11639403"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "press",
+   "date": "2026-12-17",
+   "org": "아시아경제",
+   "name": "사설",
+   "overseas": false,
+   "summary": "한은 이전 검토는 금융시장의 특수성을 외면한 발상이라며 대상에서 빼라고 했다. 금융위는 세종, 금감원은 서울이라는 엇갈린 기준도 납득하기 어렵다며 금융위 이전의 재검토를 요구했다.",
+   "links": [
+    [
+     "아시아경제",
+     "https://view.asiae.co.kr/article/2026121709505963780"
     ]
    ]
   }
