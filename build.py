@@ -2,6 +2,7 @@
 
   python build.py                 페이지를 다시 만든다
   python build.py --add new.json  새 항목을 검사해 넣고 페이지를 다시 만든다
+  python build.py --update new.json  이미 실린 사람의 항목을 새 내용으로 바꾼다(링크는 기존 것에 더한다)
 
 항목 꼴(new.json 은 이 항목들의 목록):
   {"stance": "oppose|neutral|support", "group": "politics|official|bok|academia|press|sejong|overseas",
@@ -19,7 +20,8 @@ group: politics 정치인(선출직·정당), official 관료(정부·청와대)
   overseas 해외(외국 학자·국제기구·외국 금융회사와 언론). overseas 가 true 이면 group 은 반드시 overseas 로 적는다
 
 화면에는 이름을 앞에, 소속을 뒤에 쓴다. name 이 UNNAMED 에 있으면(사설 등) 매체·기관명이 앞에 온다.
-같은 사람·매체의 같은 기사, 또는 같은 날의 같은 사람은 건너뛴다. 언론은 org 가 MAJOR_PRESS 의 매체명으로 시작하는 것만 싣는다(지역지·소규모 매체 제외). 한국은행은 org 가 BOK_ORGS 인 것만 싣는다. 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
+한 사람은 한 항목이다. 이미 실린 사람은 --add 때 건너뛰며, 새로운 말을 했으면 예전 요지까지 합쳐 쓴 항목을 --update 로 넣는다
+(date 는 가장 최근 날짜, 요지에는 '12월 17일에는 …, 21일에는 …'처럼 날짜를 적는다). 사설·입장문 등은 같은 기관의 같은 기사나 같은 날 것만 건너뛴다. 언론은 org 가 MAJOR_PRESS 의 매체명으로 시작하는 것만 싣는다(지역지·소규모 매체 제외). 한국은행은 org 가 BOK_ORGS 인 것만 싣는다. 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
 """
 import argparse
 import datetime as dt
@@ -88,11 +90,25 @@ def is_dup(x, items):
     for y in items:
         if y["name"] != x["name"]:
             continue
-        if x["name"] in ("사설", "칼럼", "보고서", "관계자") and y["org"] != x["org"]:
+        if x["name"] not in UNNAMED:
+            return True
+        if y["org"] != x["org"]:
             continue
         if y["date"] == x["date"] or urls & {norm(u) for _, u in y["links"]}:
             return True
     return False
+
+
+def update(x, items):
+    """같은 사람의 항목을 x 로 바꾼다. 기존 링크는 뒤에 남긴다."""
+    old = [i for i, y in enumerate(items) if y["name"] == x["name"]]
+    if x["name"] in UNNAMED or len(old) != 1:
+        raise ValueError(f"--update 할 항목이 하나가 아님: {x['name']} {len(old)}건")
+    y = items[old[0]]
+    if x["date"] < y["date"]:
+        raise ValueError(f"date 가 기존 항목보다 앞섬: {x['name']}")
+    have = {norm(u) for _, u in x["links"]}
+    items[old[0]] = {**x, "links": x["links"] + [l for l in y["links"] if norm(l[1]) not in have]}
 
 
 def ko(d):
@@ -146,6 +162,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--add", type=Path)
+    ap.add_argument("--update", type=Path)
     ap.add_argument("--status", help="머리 안내의 진행 상황 문장을 바꾼다")
     a = ap.parse_args()
     data = json.loads(DATA.read_text(encoding="utf-8"))
@@ -164,17 +181,22 @@ def main():
                 print("건너뜀(전·현직 총재 아님):", x["date"], x["org"], x["name"])
                 continue
             if is_dup(x, data["items"]):
-                print("건너뜀(중복):", x["date"], x["org"], x["name"])
+                print("건너뜀(이미 실림):", x["date"], x["org"], x["name"])
                 continue
             data["items"].append(x)
             added += 1
             print("추가:", x["stance"], x["date"], x["org"], x["name"])
         print("추가한 항목:", added)
+    if a.update:
+        for x in json.loads(a.update.read_text(encoding="utf-8")):
+            check(x)
+            update(x, data["items"])
+            print("합침:", x["stance"], x["date"], x["org"], x["name"])
     if a.status:
         if re.search(r"[\[\]{}<>\n]", a.status):
             raise ValueError("status 에 쓸 수 없는 글자가 있음")
         data["status"] = a.status
-    if a.add or a.status:
+    if a.add or a.update or a.status:
         DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     build(data)
 
