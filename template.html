@@ -31,6 +31,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #6f9be0; outline-off
 header { padding: 4rem 0 2.5rem; background: var(--band); color: #c3ccd9; }
 h1 { margin: 0; color: #fff; font-size: clamp(1.75rem, 4.6vw, 2.75rem); font-weight: 750; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance; }
 .lead { max-width: 44rem; margin: 1rem 0 0; font-size: 1.05rem; }
+.lead strong { color: #fff; font-weight: 600; }
 .ratio { display: flex; gap: 3px; height: 0.6rem; margin: 2rem 0 0; }
 .ratio i { border-radius: 2px; }
 .ratio .oppose { background: #d6924d; }
@@ -118,7 +119,7 @@ footer p { margin: 0; }
 <header>
 <div class="wrap">
 <h1>한국은행 지방이전 관련 각계 의견</h1>
-<p class="lead">{{PERIOD}} 나온 의견 {{TOTAL}}건을 모았다. {{STATUS}}</p>
+<p class="lead">{{PERIOD}} 나온 의견 {{TOTAL}}건을 모았다. <strong>하루 두 번 새 의견을 찾아 업데이트한다.</strong> {{STATUS}}</p>
 {{RATIO}}
 <details>
 <summary>정리 기준</summary>
