@@ -67,21 +67,6 @@
   },
   {
    "stance": "oppose",
-   "group": "bok",
-   "date": "2026-12-22",
-   "org": "한국은행 노동조합 위원장",
-   "name": "강영대",
-   "overseas": false,
-   "summary": "라디오 인터뷰에서 한은은 한국은행법에 따른 독립기관이라며, 사전 숙의가 없었던 점을 비판하고 이전 근거의 공개를 요구했다.",
-   "links": [
-    [
-     "미디어오늘",
-     "https://www.mediatoday.co.kr/news/articleView.html?idxno=339280"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
    "group": "politics",
    "date": "2026-12-21",
    "org": "서울특별시장",
@@ -301,21 +286,6 @@
   },
   {
    "stance": "oppose",
-   "group": "bok",
-   "date": "2026-12-18",
-   "org": "한국은행 부총재보",
-   "name": "Chang Cheong-soo",
-   "overseas": false,
-   "summary": "연합뉴스 인터뷰. 협의 없이 행정기관처럼 옮기면 시장이 정부의 통화정책 개입 가능성을 의심하게 된다고 말했다.",
-   "links": [
-    [
-     "코리아타임스",
-     "https://www.koreatimes.co.kr/southkorea/20261219/bok-deputy-governor-says-relocation-could-undermine-central-bank-credibility"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
    "group": "press",
    "date": "2026-12-18",
    "org": "아시아투데이",
@@ -379,25 +349,6 @@
     [
      "머니투데이방송",
      "https://news.mtn.co.kr/article/2026121711105632059"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
-   "group": "bok",
-   "date": "2026-12-17",
-   "org": "한국은행 조사국장",
-   "name": "이동렬",
-   "overseas": false,
-   "summary": "본부 부서장과 지역본부장의 이전 반대 공동성명을 대표로 발표했다.",
-   "links": [
-    [
-     "이투데이",
-     "https://www.etoday.co.kr/news/view/2662213"
-    ],
-    [
-     "아시아경제",
-     "https://view.asiae.co.kr/article/2026122218161416126"
     ]
    ]
   },
@@ -907,25 +858,6 @@
   },
   {
    "stance": "oppose",
-   "group": "bok",
-   "date": "2026-12-22",
-   "org": "한국은행",
-   "name": "지역균형발전 보고서 집필진",
-   "overseas": false,
-   "summary": "설명 자료. 보고서의 핵심은 소수 거점도시에 기능을 모으자는 것이었다며 한은 이전의 근거가 될 수 없다고 반박했다. 금융 거점과 무관한 세종으로 옮기면 정치 논리가 앞섰던 과거의 실수를 되풀이할 수 있다고 했다.",
-   "links": [
-    [
-     "파이낸셜뉴스",
-     "https://www.fnnews.com/news/202612221755307088"
-    ],
-    [
-     "서울경제(영문)",
-     "https://en.sedaily.com/economy/2026/12/22/bok-authors-rebut-hypocrisy-charge-sejong-move-would-repeat"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
    "group": "press",
    "date": "2026-12-22",
    "org": "이투데이 기자",
@@ -1271,40 +1203,6 @@
     [
      "이데일리",
      "https://www.edaily.co.kr/News/Read?newsId=03204566645681472&mediaCodeNo=257"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
-   "group": "bok",
-   "date": "2026-12-23",
-   "org": "한국은행 노동조합 부위원장",
-   "name": "이진국",
-   "overseas": false,
-   "summary": "발표 직전 집회 발언. 정부가 결정 경위를 한마디도 설명하지 않았다며 제대로 검토하지 않은 증거라고 비판했다. 자주성과 독립성이 사라지면 중앙은행은 의미를 잃는다고도 했다.",
-   "links": [
-    [
-     "이데일리",
-     "https://www.edaily.co.kr/News/Read?newsId=03011046645681472&mediaCodeNo=257"
-    ],
-    [
-     "연합뉴스",
-     "https://www.yna.co.kr/view/AKR20261223040800002"
-    ]
-   ]
-  },
-  {
-   "stance": "oppose",
-   "group": "bok",
-   "date": "2026-12-22",
-   "org": "한국은행 노동조합",
-   "name": "16개 지역본부 지부",
-   "overseas": false,
-   "summary": "21~22일 지부별 임시총회에서 본점의 졸속 이전에 반대하는 공동성명 채택 안건을 모두 가결했다. 노조는 반대의 본질이 지방 근무 기피나 기관 이기주의가 아님을 확인한 결의라고 설명했다.",
-   "links": [
-    [
-     "조세일보",
-     "http://www.joseilbo.com/news/htmls/2026/12/20261223582432.html"
     ]
    ]
   },

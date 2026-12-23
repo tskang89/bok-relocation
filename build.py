@@ -13,13 +13,13 @@ stance 는 요지가 아니라 원문 전체를 읽고 정한다.
   oppose  이전에 반대하거나, 협의 없는 추진·이전의 효과를 비판하는 내용만 있는 것. 끝에 의례적인 절충 문구가 있어도 oppose
   support 이전을 지지하거나, 한은도 예외가 아니라고 하거나, 반대 논거를 반박하는 내용만 있는 것
   neutral 정부와 한은을 함께 비판하거나, 양쪽 근거를 모두 인정하거나, 절충안을 내거나, 찬반을 밝히지 않은 것
-group: politics 정치인(선출직·정당), official 관료(정부·청와대), bok 한국은행(전·현직, 노조),
+group: politics 정치인(선출직·정당), official 관료(정부·청와대), bok 한국은행(전·현직 총재만. 임직원·노조의 의견은 다른 group 으로도 싣지 않는다),
   academia 학계(국내 교수·연구기관, 국내 금융회사 보고서와 경제단체 입장문도), press 언론(사설·칼럼·기획기사),
   sejong 세종시(세종시장·시청·시의회와 세종 지역 경제·시민단체. 정치인·학계가 아니라 여기로. 세종대는 해당 없음),
   overseas 해외(외국 학자·국제기구·외국 금융회사와 언론). overseas 가 true 이면 group 은 반드시 overseas 로 적는다
 
 화면에는 이름을 앞에, 소속을 뒤에 쓴다. name 이 UNNAMED 에 있으면(사설 등) 매체·기관명이 앞에 온다.
-같은 사람·매체의 같은 기사, 또는 같은 날의 같은 사람은 건너뛴다. 언론은 org 가 MAJOR_PRESS 의 매체명으로 시작하는 것만 싣는다(지역지·소규모 매체 제외). 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
+같은 사람·매체의 같은 기사, 또는 같은 날의 같은 사람은 건너뛴다. 언론은 org 가 MAJOR_PRESS 의 매체명으로 시작하는 것만 싣는다(지역지·소규모 매체 제외). 한국은행은 org 가 BOK_ORGS 인 것만 싣는다. 꼴이 틀리면 아무것도 쓰지 않고 멈춘다.
 """
 import argparse
 import datetime as dt
@@ -50,6 +50,8 @@ MAJOR_PRESS = (
     "이데일리", "이투데이", "아주경제", "연합뉴스", "연합인포맥스", "뉴시스", "뉴스1",
     "KBS", "MBC", "SBS", "CBS", "YTN", "JTBC", "MBN", "TV조선", "채널A", "코리아헤럴드", "코리아타임스", "코리아중앙데일리",
 )
+# 한국은행(group bok)은 전·현직 총재만 싣는다. org 가 이와 다르면 --add 때 건너뛴다
+BOK_ORGS = ("한국은행 총재", "전 한국은행 총재")
 MAX_SUMMARY = 220  # 전문을 옮기지 않고 요지만 싣는다
 
 
@@ -157,6 +159,9 @@ def main():
         for x in new:
             if x["group"] == "press" and not x["org"].startswith(MAJOR_PRESS):
                 print("건너뜀(주요 언론 아님):", x["date"], x["org"], x["name"])
+                continue
+            if x["group"] == "bok" and x["org"] not in BOK_ORGS:
+                print("건너뜀(전·현직 총재 아님):", x["date"], x["org"], x["name"])
                 continue
             if is_dup(x, data["items"]):
                 print("건너뜀(중복):", x["date"], x["org"], x["name"])
