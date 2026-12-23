@@ -56,7 +56,7 @@ dd { margin: 0; }
 .index { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; padding-top: 2.75rem; }
 .stance { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 0.5rem; border-bottom: 2px solid var(--c); color: var(--ink); font-size: 1.1rem; font-weight: 700; text-decoration: none; }
 .stance b { color: var(--c); font-size: 1.9rem; line-height: 1.2; letter-spacing: -0.03em; }
-.index ul { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+.index ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 1.5rem; margin: 0.5rem 0 0; padding: 0; list-style: none; }
 .index li > * { display: flex; justify-content: space-between; padding: 0.2rem 0; text-decoration: none; }
 .index li b { font-weight: 600; }
 .index li span { color: #717b8b; }
@@ -98,10 +98,9 @@ footer p { margin: 0; }
   .tabs .home { margin-left: 0; }
   .index { grid-template-columns: 1fr; gap: 1.6rem; padding-top: 1.75rem; }
   .stance { min-height: 2.75rem; }
-  .index ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; margin-top: 0.7rem; }
-  .index li:has(span) { display: none; }
-  .index li a { justify-content: center; align-items: center; gap: 0.35rem; min-height: 2.75rem; padding: 0; border-radius: 6px; background: var(--wash); font-size: 0.98rem; }
-  .index li b { color: var(--c); }
+  .index ul { gap: 0.45rem; margin-top: 0.7rem; }
+  .index li > * { align-items: center; min-height: 2.75rem; padding: 0 0.9rem; border-radius: 6px; background: var(--wash); font-size: 0.98rem; }
+  .index li a b { color: var(--c); }
   section { padding-top: 3.25rem; scroll-margin-top: -1.75rem; }
   .intro { margin-bottom: 1.25rem; }
   .group { display: block; }
