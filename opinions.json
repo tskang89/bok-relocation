@@ -280,12 +280,20 @@
   {
    "stance": "oppose",
    "group": "politics",
-   "date": "2026-12-18",
+   "date": "2026-12-23",
    "org": "국민의힘 정책위의장",
    "name": "임이자",
    "overseas": false,
-   "summary": "페이스북 글. 협의 없는 이전은 독립성을 훼손하고 금융안정을 위협하며 국민 부담을 키운다는 ‘3불가론’을 폈다.",
+   "summary": "페이스북 글. 18일에는 협의 없는 이전이 독립성 훼손, 금융안정 위협, 국민 부담을 낳는다는 ‘3불가론’을 폈다. 23일에는 한은은 보내고 산업은행은 남기는 기준이 무엇이냐며 배치 평가표와 전체 비용을 공개하라고 요구했다.",
    "links": [
+    [
+     "조선비즈",
+     "https://biz.chosun.com/policy/politics/assembly/2026/12/23/HHTKQNEHWBBADH7FFVDBQL2J2M/"
+    ],
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003921111"
+    ],
     [
      "헤럴드경제",
      "https://biz.heraldcorp.com/article/10973919"
@@ -521,12 +529,20 @@
   {
    "stance": "support",
    "group": "sejong",
-   "date": "2026-12-18",
+   "date": "2026-12-23",
    "org": "세종특별자치시장",
    "name": "조상호",
    "overseas": false,
-   "summary": "입장문. 미국의 워싱턴·뉴욕처럼 행정수도와 경제수도의 기능을 나누어야 한다며 세종이 이전 최적지라고 주장했다.",
+   "summary": "18일 입장문에서는 미국 워싱턴·뉴욕처럼 행정수도와 경제수도의 기능을 나눠야 한다며 세종을 최적지로 꼽았다. 23일에는 결정을 환영하며 재정·금융·통화정책의 협력과 위기 대응이 나아질 것이라고 했다.",
    "links": [
+    [
+     "더팩트",
+     "https://news.tf.co.kr/read/national/2404692.htm"
+    ],
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003921151"
+    ],
     [
      "충청메시지(입장문)",
      "https://www.ccmessage.kr/news/articleView.html?idxno=128415"
@@ -758,12 +774,16 @@
   {
    "stance": "oppose",
    "group": "politics",
-   "date": "2026-12-20",
+   "date": "2026-12-23",
    "org": "국민의힘 국회의원",
    "name": "나경원",
    "overseas": false,
-   "summary": "페이스북 글. 균형발전은 중요하지만 중앙은행은 일반 공공기관과 다르며, 금융시장 한가운데에서 시장의 신뢰를 지켜야 하는 기관이라고 했다. 한은 이전은 나라 경제를 건 도박이라고 비판했다.",
+   "summary": "페이스북 글. 20일에는 중앙은행은 일반 공공기관과 달리 금융시장 한가운데 있어야 한다며 이전을 나라 경제를 건 도박이라고 했다. 23일에는 소재지를 일방적으로 정하면서 독립성을 보장한다는 것은 모순이며, 환율·물가 불안으로 국민이 피해를 본다고 비판했다.",
    "links": [
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003921111"
+    ],
     [
      "대전일보",
      "https://www.daejonilbo.com/news/articleView.html?idxno=2321986"
@@ -897,12 +917,16 @@
   {
    "stance": "neutral",
    "group": "academia",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "org": "서강대 경제학부 교수",
    "name": "허준영",
    "overseas": false,
-   "summary": "라디오 인터뷰. 본점 소재지는 독립성 지수에 들어가지 않지만, 협의 없이 정하면 독립성 침해로 보일 수 있다고 했다. 대면 소통과 인력 유출 문제를 짚으며 비용과 편익을 미리 공론화했어야 한다고 말했다.",
+   "summary": "22일 라디오에서는 소재지가 독립성 지수에 들어가지 않지만 협의 없이 정하면 독립성 침해로 보일 수 있다며 비용과 편익의 공론화를 주문했다. 23일 파이낸셜타임스에는 젊은 직원 이탈이 1차 이전 때보다 두드러질 수 있다고 했다.",
    "links": [
+    [
+     "에너지경제신문",
+     "https://www.ekn.kr/web/view.php?key=20261223028507309"
+    ],
     [
      "CBS노컷뉴스",
      "https://www.nocutnews.co.kr/news/6625470"
@@ -1153,8 +1177,12 @@
    "org": "국토교통부 장관",
    "name": "홍지선",
    "overseas": false,
-   "summary": "발표 브리핑. 한은의 세종 이전은 중앙은행의 상징성과 독자성을 감안해 행정수도 완성과 연계하되 추이를 보며 진행하겠다고 했다. 이전 시기와 범위, 한국은행법 개정은 한은과 협의하겠다고 밝혔다.",
+   "summary": "발표 브리핑. 한은은 재정경제부·금융위원회와의 정책 연관성을 고려해 세종에 배치했고, 행정수도 완성 추이를 보며 시기·범위·법 개정을 협의하겠다고 했다. 한은도 지난해 전수조사에 의견을 내 이전을 몰랐다는 말은 사실이 아니라고 했다.",
    "links": [
+    [
+     "이데일리 일문일답",
+     "https://www.edaily.co.kr/News/Read?newsId=03585046645681472&mediaCodeNo=257"
+    ],
     [
      "이데일리",
      "https://www.edaily.co.kr/News/Read?newsId=03204566645681472&mediaCodeNo=257"
@@ -1338,6 +1366,229 @@
     [
      "파이낸셜뉴스",
      "https://www.fnnews.com/news/202612211551482161"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "overseas",
+   "date": "2026-12-21",
+   "org": "JP모건",
+   "name": "보고서",
+   "overseas": true,
+   "summary": "정부와 한은의 공개 갈등으로 통화정책 독립성에 대한 시장 신뢰가 흔들리고 금리 결정이 정치적으로 해석될 수 있다고 우려했다. 다만 한은의 정책 결정 방식은 바뀌지 않을 것으로 보고 금리 인상 전망을 유지했다.",
+   "links": [
+    [
+     "매일경제",
+     "https://www.mk.co.kr/article/12241161"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "overseas",
+   "date": "2026-12-23",
+   "org": "피보나치자산운용 최고경영자",
+   "name": "윤정인",
+   "overseas": true,
+   "summary": "블룸버그 인터뷰. 정부와 한은의 다음 이견은 기준금리가 될 수 있다며, 본점 소재지 결정에서 총재 의견을 묵살하면 한은이 필요할 때 금리를 올리고 유지할 수 있다는 확신이 약해진다고 지적했다.",
+   "links": [
+    [
+     "에너지경제신문",
+     "https://www.ekn.kr/web/view.php?key=20261223028507309"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-23",
+   "org": "국민의힘 국회의원",
+   "name": "안철수",
+   "overseas": false,
+   "summary": "페이스북 글. 수도권 국민과 기관을 의견 수렴도 없이 타지로 내보낸다고 비판하며, 한은까지 서울에서 내보내려면 정당법을 고쳐 민주당 중앙당사부터 지방으로 옮기라고 주장했다.",
+   "links": [
+    [
+     "머니투데이",
+     "https://www.mt.co.kr/politics/2026/12/23/2026122311440918889"
+    ],
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003921111"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-23",
+   "org": "국민의힘 국회의원",
+   "name": "윤상현",
+   "overseas": false,
+   "summary": "페이스북 글. 균형발전을 위한 공공기관 이전은 필요하지만 졸속 추진과 일방통행을 정당화할 수는 없다고 했다. 재정경제부도 한은 이전 법안에 신중 검토 의견을 냈다며 그동안 무엇을 검토했는지 따졌다.",
+   "links": [
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003921111"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "politics",
+   "date": "2026-12-23",
+   "org": "더불어민주당 최고위원",
+   "name": "전용기",
+   "overseas": false,
+   "summary": "최고위원회의 발언. 수도권 집중을 경고해 온 한은이 스스로 낸 처방을 실천해야 한다고 했다. 서울을 떠나면 왜 금리 결정이나 물가 관리를 못 하는지 설명이 없다며, 실무적 우려는 협의로 풀자고 했다.",
+   "links": [
+    [
+     "오마이뉴스",
+     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296710"
+    ],
+    [
+     "KBS",
+     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746329"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "politics",
+   "date": "2026-12-23",
+   "org": "조국혁신당 국회의원",
+   "name": "황운하",
+   "overseas": false,
+   "summary": "한은의 독립성은 서울이라는 위치가 아니라 법과 제도로 보장된다며, 세종 이전을 위한 한국은행법 개정안을 대표발의하겠다고 밝혔다. 통화정책 안정성과 업무 연속성을 지킬 이전 방안도 필요하다고 했다.",
+   "links": [
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003921151"
+    ],
+    [
+     "대전일보",
+     "https://www.daejonilbo.com/news/articleView.html?idxno=2322751"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "politics",
+   "date": "2026-12-23",
+   "org": "조국혁신당 원내대표",
+   "name": "김준형",
+   "overseas": false,
+   "summary": "소속 의원들과 연 기자회견. 균형발전 방향은 옳다고 평가하면서도, 한은은 옮기고 국책은행은 예외로 두는 것은 앞뒤가 맞지 않는다며 국책은행의 서울 잔류를 재검토하라고 요구했다.",
+   "links": [
+    [
+     "더팩트",
+     "https://news.tf.co.kr/read/ptoday/2404671.htm"
+    ],
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003920913"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "politics",
+   "date": "2026-12-23",
+   "org": "더불어민주당 세종시당",
+   "name": "입장문 · 논평",
+   "overseas": false,
+   "summary": "한은 등 27개 기관의 세종 이전을 수도권 일극 체제 극복과 행정수도 완성을 향한 결단이라고 환영했다. 임시청사 확보와 주거·교육·의료·교통 기반 확충에 힘쓰겠다고 밝혔다.",
+   "links": [
+    [
+     "더팩트",
+     "https://news.tf.co.kr/read/national/2404692.htm"
+    ],
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003921151"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "sejong",
+   "date": "2026-12-23",
+   "org": "세종특별자치시의회",
+   "name": "입장문 · 논평",
+   "overseas": false,
+   "summary": "한은을 포함한 27개 기관 이전으로 행정수도 입지를 다질 기반이 마련됐다고 환영했다. 양질의 일자리와 지역경제 활성화로 이어지도록 정부가 적극 대응할 것을 촉구했다.",
+   "links": [
+    [
+     "충남일보",
+     "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928629"
+    ],
+    [
+     "뉴시스",
+     "https://www.newsis.com/view/NISX20261223_0003921151"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "academia",
+   "date": "2026-12-22",
+   "org": "자본시장연구원 선임연구위원",
+   "name": "박창균",
+   "overseas": false,
+   "summary": "통화정책의 독립성과 조직의 독립성은 구분해야 한다고 지적했다. 1조원을 들여 옮길 필요가 있는지는 정치권이 논의하고 책임질 문제이며, 옮기더라도 지급결제와 시장 거래 담당은 서울에 남을 수밖에 없다고 봤다.",
+   "links": [
+    [
+     "이뉴스투데이",
+     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507318"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "academia",
+   "date": "2026-12-21",
+   "org": "고려대 경제학과 교수 · 한국경제학회장",
+   "name": "강성진",
+   "overseas": false,
+   "summary": "한은만 유독 시장과 가까워야 한다는 논리는 맞지 않는다고 했다. 서울 잔류에 집착하기보다 고유 업무에 어떤 차질이 생기는지 구체적으로 설명해야 하며, 독립성은 스스로 찾아야 하는 것이라고 말했다.",
+   "links": [
+    [
+     "이데일리",
+     "https://www.edaily.co.kr/News/Read?newsId=02899526645680816&mediaCodeNo=257"
+    ],
+    [
+     "서울경제",
+     "https://www.sedaily.com/article/20128896"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "academia",
+   "date": "2026-12-20",
+   "org": "서울시립대 세무학과 교수 · 한국재정학회장",
+   "name": "김우철",
+   "overseas": false,
+   "summary": "균형발전 논리가 중앙은행 독립성보다 상위 개념일 수 있느냐고 반문했다. 지금 균형발전이 안 되는 곳은 세종시가 아니라며 이전의 균형발전 효과에도 의문을 나타냈다.",
+   "links": [
+    [
+     "서울경제",
+     "https://www.sedaily.com/article/20128896"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "press",
+   "date": "2026-12-23",
+   "org": "경향신문",
+   "name": "기획기사",
+   "overseas": false,
+   "summary": "뉴스레터 ‘점선면’. 양쪽 논거를 정리하며 갈등의 불씨로 숙의 부족을 꼽았다. 정부의 밀어붙이기도 한은의 버티기도 공감을 얻기 어렵다며, 속도보다 충분한 논의와 타협이 중요하다고 했다.",
+   "links": [
+    [
+     "경향신문",
+     "https://www.khan.co.kr/article/202612230700001"
     ]
    ]
   }
