@@ -2395,6 +2395,44 @@
      "https://news.ikbc.co.kr/article/view/kbc202612240065"
     ]
    ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-26",
+   "org": "국민의힘 수석대변인",
+   "name": "박성훈",
+   "overseas": false,
+   "summary": "논평. 균형발전은 국가적 과제지만 납득할 기준과 소통이 빠졌다고 했다. 국책은행과 금감원은 서울에 남기면서 통화신용정책의 중심인 한은을 옮기는 것은 모순이라며, 이전 계획의 전면 재검토와 논의 과정 공개를 요구했다.",
+   "links": [
+    [
+     "메트로신문",
+     "https://www.metroseoul.co.kr/article/20261226500027"
+    ],
+    [
+     "시사포커스",
+     "http://www.sisafocus.co.kr/news/articleView.html?idxno=369504"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "politics",
+   "date": "2026-12-26",
+   "org": "더불어민주당 상근부대변인",
+   "name": "안태훈",
+   "overseas": false,
+   "summary": "서면 브리핑. 이전 비용은 걱정하면서 수도권 과밀과 지방 소멸의 비용은 왜 외면하느냐고 물었다. 국책은행과 금감원, 한은은 핵심 기능이 서로 달라 달리 배치하는 것이 모순이 아니라며, 정부가 한은과 긴밀히 협의할 것이라고 했다.",
+   "links": [
+    [
+     "메트로신문",
+     "https://www.metroseoul.co.kr/article/20261226500027"
+    ],
+    [
+     "시사포커스",
+     "http://www.sisafocus.co.kr/news/articleView.html?idxno=369504"
+    ]
+   ]
   }
  ]
 }
