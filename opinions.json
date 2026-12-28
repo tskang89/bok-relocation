@@ -2757,6 +2757,127 @@
      "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508825"
     ]
    ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-28",
+   "org": "국민의힘 대표",
+   "name": "장동혁",
+   "overseas": false,
+   "summary": "페이스북 글. 한은 춘천 이전은 4년 전 강원도지사 후보 개인의 지방선거 공약이었을 뿐 중앙당 공약이 아니었다며, 대통령이 이를 국민의힘 공약으로 거론한 것은 가짜뉴스라고 했다. 정당의 공약과 정부의 정책을 같은 선상에 놓을 수 없다고도 했다.",
+   "links": [
+    [
+     "뉴스웍스",
+     "https://www.newsworks.co.kr/news/articleView.html?idxno=908240"
+    ],
+    [
+     "네이트(뉴스1 게재본)",
+     "https://m.news.nate.com/view/20261228n13625"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "politics",
+   "date": "2026-12-28",
+   "org": "더불어민주당 국회의원",
+   "name": "문진석",
+   "overseas": false,
+   "summary": "SNS 글. 국가균형발전은 어느 정권에서도 멈출 수 없는 핵심 과제였지만 매번 저항에 부딪혀 좌초됐다고 했다. 세종 이전에 반대하는 한은도 반성하고 국민을 위한 일에 협조해야 한다며, 대통령의 개혁 의지에 호응하라고 촉구했다.",
+   "links": [
+    [
+     "네이트(YTN 게재본)",
+     "https://m.news.nate.com/view/20261228n12513"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "official",
+   "date": "2026-12-28",
+   "org": "청와대",
+   "name": "관계자",
+   "overseas": false,
+   "summary": "기자들과 만나 한은은 법으로 설립된 무자본 특수법인으로 공적 성격을 가진 기관이라고 했다. 한은이 국민 세금으로 운영된다는 대통령의 말은 국가가 존립을 뒷받침한다는 뜻의 포괄적 표현이라고 설명했다. 공공기관 2차 이전은 한 정권의 문제가 아니라고 했다.",
+   "links": [
+    [
+     "서울경제",
+     "https://m.sedaily.com/article/20131594"
+    ],
+    [
+     "디지털타임스",
+     "https://www.dt.co.kr/article/12102695"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "official",
+   "date": "2026-12-28",
+   "org": "국토교통부",
+   "name": "입장문 · 논평",
+   "overseas": false,
+   "summary": "보도참고자료. 발권력 동원을 거절한 데 따른 보복 이전이라는 의혹을 부인했다. 한은은 관련 법상 공공기관이어서 계획 초기부터 검토 대상이었다고 했다. 본점 소재지는 통화신용정책과 별개이며, 이전 뒤에도 중립성과 자주성을 보장하겠다고 했다.",
+   "links": [
+    [
+     "파이낸셜뉴스",
+     "https://fnnews.com/news/202612281154257228"
+    ],
+    [
+     "SBS",
+     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912517"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "academia",
+   "date": "2026-12-28",
+   "org": "상명대 대학원 부동산학과 교수",
+   "name": "전해정",
+   "overseas": false,
+   "summary": "본점 소재지가 법률에 적혀 있으면 행정계획만으로 바꿀 수 없고, 정책적 필요가 법적 절차를 대신할 수 없다고 했다. 국책은행과 금감원은 서울에 남기고 한은만 옮기는 것은 모순이며, 민간이 따라오게 할 기능 설계도 없다고 지적했다.",
+   "links": [
+    [
+     "파이낸셜뉴스",
+     "https://www.fnnews.com/news/202612251142299074"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "press",
+   "date": "2026-12-27",
+   "org": "아주경제",
+   "name": "사설",
+   "overseas": false,
+   "summary": "균형발전은 반드시 가야 할 길이지만 절차의 미비와 모호한 기준까지 덮을 수는 없다고 했다. 금감원과 국책은행은 서울에 두고 한은을 세종으로 옮기는 배치에 의문을 나타내며, 속도전을 멈추고 설득과 조정으로 보완책을 마련하라고 주문했다.",
+   "links": [
+    [
+     "아주경제",
+     "https://www.ajunews.com/view/20261227113528507"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-24",
+   "org": "서울 중구청장",
+   "name": "김길성",
+   "overseas": false,
+   "summary": "성명. 이전 대상 174곳 중 한은을 비롯한 34곳이 중구에 있다며 이전 계획의 전면 재검토를 촉구했다. 상권과 고용, 지방세 수입이 줄어 주민 생계와 복지에 타격이 될 수 있다며 경제적 영향평가와 재정 보전 대책을 요구했다.",
+   "links": [
+    [
+     "헤럴드경제",
+     "https://biz.heraldcorp.com/article/10981339"
+    ],
+    [
+     "서울신문",
+     "https://go.seoul.co.kr/news/newsView.php?id=20261224500167"
+    ]
+   ]
   }
  ]
 }
