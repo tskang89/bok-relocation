@@ -487,12 +487,16 @@
   {
    "stance": "support",
    "group": "politics",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "org": "더불어민주당 국회의원",
    "name": "안도걸",
    "overseas": false,
-   "summary": "한은의 소재지와 통화정책 독립성은 나누어 접근해야 한다는 입장을 밝혔다.",
+   "summary": "22일에는 한은의 소재지와 통화정책 독립성은 나누어 접근해야 한다고 했다. 29일 원내대책회의에서는 한은 등 15개 기관의 소재지를 정한 법률 개정과 정주 지원을 함께 다룰 국회 특별위원회를 제안하고, 한은 임직원에게 대승적 결단을 기대한다고 했다.",
    "links": [
+    [
+     "머니투데이",
+     "https://www.mt.co.kr/politics/2026/12/29/2026122910180615578"
+    ],
     [
      "일간투데이",
      "https://www.dtoday.co.kr/news/articleView.html?idxno=812312"
@@ -3093,6 +3097,96 @@
     [
      "MBC 라디오",
      "https://www.youtube.com/watch?v=TKB7VaIbys4"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "press",
+   "date": "2026-12-30",
+   "org": "중앙일보",
+   "name": "사설",
+   "overseas": false,
+   "summary": "균형발전의 필요성에는 이견이 없지만 이전 계획의 원칙과 기준이 불분명하다고 했다. 산업은행은 서울에 남기고 중앙은행인 한은은 세종으로 보내며 금융기관을 흩어 놓는 것은 정치적 나눠먹기라는 지적을 피하기 어렵다고 썼다. 대통령의 강행 의지를 일방통행이라고 비판했다.",
+   "links": [
+    [
+     "중앙일보",
+     "https://www.joongang.co.kr/article/25491831"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "academia",
+   "date": "2026-12-29",
+   "org": "서울대 국제대학원 교수",
+   "name": "이윤수",
+   "overseas": false,
+   "summary": "조선일보 칼럼. 한은이 통째로 가면 시장과 멀어지고 시장 부서만 서울에 남기면 정책 결정과 집행이 갈라진다고 했다. 정부와 가까워지는 편익이 더 크다는 근거를 묻고, 시기와 방법을 협의하기 전에 독립적인 평가로 옮길지 말지부터 따지자고 했다.",
+   "links": [
+    [
+     "조선일보",
+     "https://www.chosun.com/opinion/chosun_column/2026/12/29/CRIIVLCOYBCR7FPNNMRGHSCIME/"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "academia",
+   "date": "2026-12-29",
+   "org": "KAIST 금융전문대학원 초빙교수",
+   "name": "강태수",
+   "overseas": false,
+   "summary": "한국경제 칼럼. 중앙은행이 설 자리는 시장 곁이라고 했다. 협의 없는 이전은 독립성에 대한 의심을 낳아 시장금리를 올릴 수 있고, 위기 대응도 늦어질 수 있다고 봤다. 한은도 시장 곁에 있어야 하는 이유를 국민의 언어로 설명해야 한다며 공청회를 제안했다.",
+   "links": [
+    [
+     "한국경제",
+     "https://www.hankyung.com/article/2026122991801"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "press",
+   "date": "2026-12-29",
+   "org": "이데일리 기자",
+   "name": "장영은",
+   "overseas": false,
+   "summary": "세입 감소, 금융회사의 전용회선·금고 비용, 위기 대응 능력 저하 등 보이지 않는 비용까지 따져야 한다고 했다. 이전 대상부터 정하고 비용을 나중에 따지는 것은 순서가 뒤바뀐 것이라며, 비용과 편익을 숫자로 공개한 뒤 법 개정 여부를 정하라고 썼다.",
+   "links": [
+    [
+     "이데일리",
+     "https://www.edaily.co.kr/News/Read?newsId=05093846645683440&mediaCodeNo=257"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-29",
+   "org": "국민의힘 사무총장",
+   "name": "정희용",
+   "overseas": false,
+   "summary": "원내대책회의 발언. 한은은 세금이 아니라 이자와 외환자산 운용 등 자체 수익으로 운영되며 지난해 10조7050억원을 국고에 냈다고 했다. 이전에 반발하는 노조를 향해 한은도 세금으로 운영된다고 한 대통령에게 국민과 한은 구성원에 대한 사과를 요구했다.",
+   "links": [
+    [
+     "아이뉴스24",
+     "https://www.inews24.com/view/9992859"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-29",
+   "org": "국민의힘 국회의원",
+   "name": "최형두",
+   "overseas": false,
+   "summary": "원내대책회의 발언. 중앙은행은 지방으로 옮기면서 산업은행과 수출입은행은 여당 대표의 지역구가 있는 서울에 남겼다며, 국가와 정부, 공기업의 기능을 지역 갈라치기에 내던지고 있다고 비판했다.",
+   "links": [
+    [
+     "아이뉴스24",
+     "https://www.inews24.com/view/9992859"
     ]
    ]
   }
