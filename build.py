@@ -36,9 +36,9 @@ DATA = ROOT / "opinions.json"
 PAGE = ROOT / "_site" / "index.html"
 TEMPLATE = ROOT / "template.html"
 SECTIONS = [
-    ("oppose", "지방이전 반대", "본점 이전에 반대하거나, 협의 없는 이전 추진을 비판한 의견이다."),
-    ("neutral", "지방이전 중립 및 신중", "찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다."),
-    ("support", "지방이전 찬성", "본점 이전을 지지하거나, 한은도 예외가 될 수 없다고 보거나, 이전 반대 논거를 반박한 의견이다."),
+    ("oppose", "강제이전 반대", "본점 이전에 반대하거나, 협의 없는 이전 추진을 비판한 의견이다."),
+    ("neutral", "강제이전 중립 및 신중", "찬반을 밝히지 않았거나, 양쪽을 함께 짚으며 숙의와 절충을 주문한 의견이다."),
+    ("support", "강제이전 찬성", "본점 이전을 지지하거나, 한은도 예외가 될 수 없다고 보거나, 이전 반대 논거를 반박한 의견이다."),
 ]
 GROUPS = [("politics", "정치인"), ("official", "관료"), ("academia", "학계"), ("press", "언론"),
           ("overseas", "해외"), ("bok", "한국은행"), ("sejong", "세종시")]
@@ -124,7 +124,7 @@ def build(data):
     nav, out, tabs, ratio = [], [], [], []
     for k, title, intro in SECTIONS:
         mine = [x for x in items if x["stance"] == k]
-        tabs.append(f'<a class="{k}" href="#{k}">{title.removeprefix("지방이전 ")} <b>{len(mine)}</b></a>')
+        tabs.append(f'<a class="{k}" href="#{k}">{title.removeprefix("강제이전 ")} <b>{len(mine)}</b></a>')
         ratio.append(f'<i class="{k}" style="flex: {len(mine)}"></i>')
         nav.append(f'<div class="{k}">\n<a class="stance" href="#{k}">{title} <b>{len(mine)}</b></a>\n<ul>')
         out.append(f'<section id="{k}" class="{k}">\n<h2>{title} <small>{len(mine)}건</small></h2>\n<p class="intro">{intro}</p>')
