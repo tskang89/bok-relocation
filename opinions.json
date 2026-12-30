@@ -2527,12 +2527,20 @@
   {
    "stance": "oppose",
    "group": "politics",
-   "date": "2026-12-26",
+   "date": "2026-12-29",
    "org": "국민의힘 수석대변인",
    "name": "박성훈",
    "overseas": false,
-   "summary": "26일 논평 두 건. 국책은행과 금감원은 서울에 남기면서 통화신용정책의 중심인 한은을 옮기는 것은 모순이라며 전면 재검토와 논의 과정 공개를 요구했다. 대통령의 공개질의에는 지방 이전 자체가 아니라 협의와 원칙, 공론화 없이 밀어붙이는 의사결정이 문제라며, 정책 논쟁을 지역 갈등으로 바꾸는 것이라고 반박했다.",
+   "summary": "26일 논평에서는 국책은행은 남기고 한은을 옮기는 것은 모순이라며 전면 재검토를 요구했고, 협의와 공론화 없이 밀어붙이는 의사결정이 문제라고 했다. 29일 페이스북에서는 독립성 훼손 우려에도 한은 이전은 밀어붙이면서 산업은행은 서울에 남긴 이유를 물으며 정치적 거래가 있었는지 밝히라고 했다.",
    "links": [
+    [
+     "부산일보",
+     "https://mobile.busan.com/view/busan/view.php?code=2026122916180016634"
+    ],
+    [
+     "노컷뉴스",
+     "https://www.nocutnews.co.kr/news/6628629"
+    ],
     [
      "경향신문",
      "https://www.khan.co.kr/article/202612261824001/"
@@ -3283,6 +3291,130 @@
     [
      "아시아경제",
      "https://www.asiae.co.kr/article/opinion-column/2026122911193729829"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "press",
+   "date": "2026-12-31",
+   "org": "서울경제",
+   "name": "사설",
+   "overseas": false,
+   "summary": "금융시장과의 직접 연계를 이유로 국책은행과 금감원을 남긴다면, 외환시장 안정을 맡고 금융기관의 최종 대부자인 한은이야말로 서울에 남아야 한다고 했다. 한은 총재가 구체적 계획을 미리 전달받지 못한 점도 짚으며, 평가 지표와 배점, 판단 근거를 공개하라고 썼다.",
+   "links": [
+    [
+     "서울경제",
+     "https://www.sedaily.com/article/20132845"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "academia",
+   "date": "2026-12-30",
+   "org": "원광대 경제금융학과 교수",
+   "name": "최남진",
+   "overseas": false,
+   "summary": "서울경제에 한 말. 한은은 세후 이익 대부분을 국고에 내므로 이전 비용을 스스로 부담하더라도 정부 세입에 간접적으로 영향을 줄 수밖에 없다고 지적했다. 이전 자체에 대한 찬반은 기사에 나오지 않는다.",
+   "links": [
+    [
+     "서울경제",
+     "https://www.sedaily.com/article/20132711"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "academia",
+   "date": "2026-12-30",
+   "org": "중부대 행정학과 교수",
+   "name": "권오철",
+   "overseas": false,
+   "summary": "한은 이전은 본점 주소만 옮기는 문제가 아니라며 국회 입법과 직원 정착 여건, 노조와의 근로조건 협의가 함께 풀려야 한다고 했다. 내년 상반기의 이전계획 수립 과정이 실질적인 분수령이 될 것으로 봤다.",
+   "links": [
+    [
+     "동양일보",
+     "https://www.dynews.co.kr/news/articleView.html?idxno=880517"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "academia",
+   "date": "2026-12-30",
+   "org": "서울연구원",
+   "name": "보고서",
+   "overseas": false,
+   "summary": "1차 이전 뒤에도 수도권 순유입이 늘었다며 2차 이전의 효과를 다시 검증하라고 했다. 금융기관은 전문인력 이탈과 협력망 약화로 시장 대응에 차질이 생길 수 있다고 봤다. 기관 전체 이전, 기능별 이전, 현 위치 유지를 비용과 편익으로 비교해 정하자고 제안했다.",
+   "links": [
+    [
+     "이데일리",
+     "https://www.edaily.co.kr/News/Read?newsId=03230806645683768&mediaCodeNo=257"
+    ],
+    [
+     "한국일보",
+     "https://www.hankookilbo.com/news/article/A2026123011410005435"
+    ]
+   ]
+  },
+  {
+   "stance": "support",
+   "group": "politics",
+   "date": "2026-12-30",
+   "org": "전 더불어민주당 대변인",
+   "name": "김진욱",
+   "overseas": false,
+   "summary": "KBC 방송 발언. 한은의 독립성은 외부의 관여 없이 금리 등 통화정책을 결정할 수 있느냐에 달려 있다고 했다. 한은도 보고서에서 공공기관 지방 이전의 긍정적 효과를 제시했다며, 지역 균형발전이라는 본래 목표를 함께 논의해야 한다고 강조했다.",
+   "links": [
+    [
+     "KBC광주방송",
+     "https://news.ikbc.co.kr/article/view/kbc202612300067"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-30",
+   "org": "국민의힘 대변인",
+   "name": "이준우",
+   "overseas": false,
+   "summary": "KBC 방송 발언. 석유 최고가격제에 쓴소리를 하고 이익금 출연에 난색을 보인 뒤 한은이 갑자기 이전 명단에 올랐다며 보복성 의도가 있었던 것 아니냐고 물었다. 본점을 새로 고친 지 얼마 되지 않아 약 1조원을 들여 옮기는 것이 합리적이냐고도 했다.",
+   "links": [
+    [
+     "KBC광주방송",
+     "https://news.ikbc.co.kr/article/view/kbc202612300067"
+    ]
+   ]
+  },
+  {
+   "stance": "neutral",
+   "group": "politics",
+   "date": "2026-12-30",
+   "org": "전 더불어민주당 상근부대변인",
+   "name": "하헌기",
+   "overseas": false,
+   "summary": "KBC 방송 발언. 보복설은 근거를 확인하기 어렵다며, 정부는 세종에 있는 부처와의 정책 공조를 고려해 한은 이전을 정했다고 설명했다. 다만 의견 수렴과 통보 절차를 살피고, 시장과 지역경제에 미칠 효과를 자료로 차분하게 검토해야 한다고 했다.",
+   "links": [
+    [
+     "KBC광주방송",
+     "https://news.ikbc.co.kr/article/view/kbc202612300067"
+    ]
+   ]
+  },
+  {
+   "stance": "oppose",
+   "group": "politics",
+   "date": "2026-12-30",
+   "org": "국민의힘 대전 대덕구당협위원장",
+   "name": "박경호",
+   "overseas": false,
+   "summary": "세종에서 열린 국민의힘 집회 발언. 대통령이 자기 말을 듣지 않는 한은을 지방으로 옮겨 중앙은행의 독립성을 짓밟고 있다고 주장했다.",
+   "links": [
+    [
+     "대전MBC",
+     "https://tjmbc.co.kr/NewsArticle/881896"
     ]
    ]
   }
